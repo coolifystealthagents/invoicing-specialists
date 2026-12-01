@@ -354,9 +354,6 @@
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .review-controls {
-    display: none;
-  }
   .review-track {
     animation: none;
     display: grid;
@@ -371,6 +368,20 @@
   }
   .review-card {
     width: auto;
+  }
+  .review-marquee.is-playing {
+    overflow: hidden;
+  }
+  .review-marquee.is-playing .review-track {
+    animation: reviewMarquee 80s linear infinite;
+    display: flex;
+    width: max-content;
+  }
+  .review-marquee.is-playing .review-card {
+    flex: 0 0 280px;
+  }
+  .review-marquee.is-playing .review-track .review-card:nth-child(n + 11) {
+    display: block;
   }
 }
 
