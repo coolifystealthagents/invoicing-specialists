@@ -33,18 +33,6 @@ export default function BlogPage() {
           />
         </div>
       </header>
-      <section className="content-wrap index-intro">
-        <p className="eyebrow">Use the library</p>
-        <div>
-          <h2>Turn recurring billing friction into a defined workflow.</h2>
-          <p>
-            Each guide examines a practical control, queue, handoff, or
-            exception. Use the articles to identify what a specialist can
-            prepare, what evidence a reviewer needs, and what must remain a
-            human decision.
-          </p>
-        </div>
-      </section>
       <BlogIndex
         posts={blogPosts.map(
           ({ slug, title, description, category, publishedAt, thumbnail }) => ({
