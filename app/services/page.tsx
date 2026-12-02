@@ -2,12 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { site } from "@/lib/site";
-import {
-  AccountableReviewIcon,
-  ArrowIcon,
-  PreparationIcon,
-  SourceRecordsIcon,
-} from "@/components/Icons";
+import { ArrowIcon } from "@/components/Icons";
 
 export const metadata: Metadata = {
   title: "Specialist support services",
@@ -115,48 +110,6 @@ export default function ServicesPage() {
           </figcaption>
         </figure>
       </header>
-
-      <section
-        className="service-operating-model"
-        aria-labelledby="operating-model-title"
-      >
-        <h2 id="operating-model-title" className="sr-only">
-          Invoicing support operating model
-        </h2>
-        <article>
-          <SourceRecordsIcon />
-          <div>
-            <span>Input</span>
-            <strong>Approved source records</strong>
-            <p>
-              Contracts, schedules, usage, customer instructions, and supporting
-              evidence.
-            </p>
-          </div>
-        </article>
-        <article>
-          <PreparationIcon />
-          <div>
-            <span>Preparation</span>
-            <strong>A defined specialist lane</strong>
-            <p>
-              Drafting, organizing, checking, maintaining, or reporting under a
-              written rule.
-            </p>
-          </div>
-        </article>
-        <article>
-          <AccountableReviewIcon />
-          <div>
-            <span>Decision</span>
-            <strong>An accountable finance owner</strong>
-            <p>
-              Review, approval, release, policy, and exceptions stay with
-              authorized people.
-            </p>
-          </div>
-        </article>
-      </section>
 
       <section
         id="service-collection"
