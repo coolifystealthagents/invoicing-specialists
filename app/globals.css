@@ -1516,7 +1516,25 @@ summary:focus-visible {
   margin-inline: auto;
 }
 .service-faq {
-  max-width: 900px;
+  width: min(100%, 68rem);
+  max-width: none;
+  margin-inline: auto;
+  padding: clamp(3rem, 5vw, 4.5rem) clamp(1.25rem, 4vw, 3rem)
+    clamp(3rem, 5vw, 4.5rem);
+}
+.service-faq > .eyebrow,
+.service-faq > h2 {
+  text-align: center;
+}
+.service-faq > h2 {
+  max-width: 30ch;
+  margin-inline: auto;
+  text-wrap: balance;
+}
+.service-faq > details {
+  width: min(100%, 52rem);
+  margin-inline: auto;
+  text-align: left;
 }
 .service-faq details {
   border-top: 1px solid #bba999;
