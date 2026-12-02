@@ -5,11 +5,15 @@ import { blogPosts } from '@/lib/content';
 import proof from '@/content/stealth-agents-proof.json';
 import {
   ArrowIcon,
+  AccountableReviewIcon,
   CheckIcon,
   ClipboardAlertIcon,
   DocumentSearchIcon,
   DocumentSendIcon,
   InboxReceiveIcon,
+  PreparationIcon,
+  QueueFlowIcon,
+  ShieldCheckIcon,
   SparkIcon,
 } from './Icons';
 
@@ -30,22 +34,22 @@ const serviceCardDetails: Record<string, string> = {
 
 const engagementSteps = [
   {
-    number: '01',
+    Icon: QueueFlowIcon,
     title: 'Map one billing queue',
     copy: 'Bring a redacted example, the billing calendar, common exceptions, and the people who own each decision.',
   },
   {
-    number: '02',
+    Icon: ShieldCheckIcon,
     title: 'Set the role and boundaries',
     copy: 'Agree on inputs, outputs, review points, escalation owners, system permissions, and what stays with finance.',
   },
   {
-    number: '03',
+    Icon: AccountableReviewIcon,
     title: 'Meet a matched specialist',
     copy: 'Review a candidate against your systems, billing cadence, documentation standards, and coordination needs.',
   },
   {
-    number: '04',
+    Icon: PreparationIcon,
     title: 'Review the first handoffs',
     copy: 'Your team provides written instructions and role-based access. Start with an approved queue, then review early samples together before widening scope.',
   },
@@ -208,10 +212,10 @@ export function HomePage() {
             <h2 id="engagement-title">Agree on the handoff before the work begins.</h2>
             <p className="engagement-lede">The launch is shaped around your billing cycle, systems, access rules, and review owners. No timing is assumed before the workflow is scoped.</p>
             <ol className="engagement-steps">
-              {engagementSteps.map((step) => (
-                <li key={step.number}>
-                  <span>{step.number}</span>
-                  <div><h3>{step.title}</h3><p>{step.copy}</p></div>
+              {engagementSteps.map(({ Icon, title, copy }) => (
+                <li key={title}>
+                  <span className="engagement-step-icon" aria-hidden="true"><Icon /></span>
+                  <div><h3>{title}</h3><p>{copy}</p></div>
                 </li>
               ))}
             </ol>

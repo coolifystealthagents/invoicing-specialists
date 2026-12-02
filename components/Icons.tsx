@@ -109,3 +109,21 @@ export function DocumentSendIcon() {
     </svg>
   );
 }
+
+export function QueueFlowIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M4 5h11M4 10h8M4 15h6M4 20h5" />
+      <path d="M13 14h6m-3-3 3 3-3 3" />
+    </svg>
+  );
+}
+
+export function ShieldCheckIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M12 3 20 6v5c0 5-3.4 8.3-8 10-4.6-1.7-8-5-8-10V6z" />
+      <path d="m8.5 12 2.3 2.3 4.8-5" />
+    </svg>
+  );
+}

@@ -3741,24 +3741,35 @@ textarea::placeholder {
 }
 .engagement-steps {
   display: grid;
-  gap: 0.75rem;
+  gap: 1rem;
   margin: 1.5rem 0;
   padding: 0;
   list-style: none;
 }
 .engagement-steps li {
   display: grid;
-  grid-template-columns: 2.3rem minmax(0, 1fr);
-  gap: 0.8rem;
+  grid-template-columns: 2.75rem minmax(0, 1fr);
+  gap: 1rem;
   align-items: start;
 }
-.engagement-steps li > span {
-  padding-top: 0.15rem;
-  color: #8b421e;
-  font-size: 0.75rem;
-  font-weight: 850;
-  letter-spacing: 0.08em;
-  font-variant-numeric: tabular-nums;
+.engagement-step-icon {
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  place-items: center;
+  border: 1px solid #bb632f;
+  border-radius: 50%;
+  background: #f1d6a8;
+  color: #6f3218;
+}
+.engagement-step-icon svg {
+  width: 1.35rem;
+  height: 1.35rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 .engagement-steps h3 {
   margin: 0;
@@ -3928,6 +3939,14 @@ textarea::placeholder {
     padding-block: 1rem;
   }
   .workflow-example-icon {
+    width: 2.6rem;
+    height: 2.6rem;
+  }
+  .engagement-steps li {
+    grid-template-columns: 2.6rem minmax(0, 1fr);
+    gap: 0.8rem;
+  }
+  .engagement-step-icon {
     width: 2.6rem;
     height: 2.6rem;
   }
