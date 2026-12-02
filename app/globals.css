@@ -3567,41 +3567,52 @@ textarea::placeholder {
 .home .workflow-example {
   background: #fff;
 }
+.home #workflow-example-title {
+  scroll-margin-top: 110px;
+}
 .workflow-example-layout {
   display: grid;
   grid-template-columns: minmax(0, 1.08fr) minmax(330px, 0.92fr);
-  gap: clamp(2rem, 5vw, 5rem);
+  gap: clamp(2rem, 4vw, 4rem);
   align-items: start;
 }
 .workflow-example-steps {
   display: grid;
-  gap: 0;
+  gap: 0.4rem;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 .workflow-example-steps li {
   display: grid;
-  grid-template-columns: 2.5rem minmax(0, 1fr);
-  gap: 0.85rem;
-  padding: 1.15rem 0;
+  grid-template-columns: 2.75rem minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+  padding: 1rem 0 1.1rem;
   border-top: 1px solid #d4c6b8;
 }
 .workflow-example-steps li:first-child {
-  padding-top: 0;
+  padding-top: 0.15rem;
   border-top: 0;
 }
-.workflow-example-number {
+.workflow-example-icon {
   display: grid;
-  width: 2.4rem;
-  height: 2.4rem;
+  width: 2.75rem;
+  height: 2.75rem;
   place-items: center;
   border: 1px solid #bb632f;
   border-radius: 50%;
+  background: #f1d6a8;
   color: #6f3218;
-  font-size: 0.76rem;
-  font-weight: 800;
-  font-variant-numeric: tabular-nums;
+}
+.workflow-example-icon svg {
+  width: 1.35rem;
+  height: 1.35rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 .workflow-example-steps h3 {
   margin: 0.1rem 0 0.35rem;
@@ -3907,6 +3918,18 @@ textarea::placeholder {
   }
   .workflow-example-layout {
     gap: 1.5rem;
+  }
+  .home #workflow-example-title {
+    scroll-margin-top: 9rem;
+  }
+  .workflow-example-steps li {
+    grid-template-columns: 2.6rem minmax(0, 1fr);
+    gap: 0.8rem;
+    padding-block: 1rem;
+  }
+  .workflow-example-icon {
+    width: 2.6rem;
+    height: 2.6rem;
   }
   .engagement-visual {
     width: 100%;

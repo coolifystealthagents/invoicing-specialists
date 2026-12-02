@@ -3,7 +3,15 @@ import Link from 'next/link';
 import { site } from '@/lib/site';
 import { blogPosts } from '@/lib/content';
 import proof from '@/content/stealth-agents-proof.json';
-import { ArrowIcon, CheckIcon, SparkIcon } from './Icons';
+import {
+  ArrowIcon,
+  CheckIcon,
+  ClipboardAlertIcon,
+  DocumentSearchIcon,
+  DocumentSendIcon,
+  InboxReceiveIcon,
+  SparkIcon,
+} from './Icons';
 
 const CTA = ({ id, children }: { id: string; children: React.ReactNode }) => (
   <Link id={id} className="button primary" href="/contact-us">
@@ -40,6 +48,29 @@ const engagementSteps = [
     number: '04',
     title: 'Review the first handoffs',
     copy: 'Your team provides written instructions and role-based access. Start with an approved queue, then review early samples together before widening scope.',
+  },
+];
+
+const invoiceWorkflowSteps = [
+  {
+    Icon: InboxReceiveIcon,
+    title: 'Receive the billing details',
+    copy: 'The queue shows Cedar Ridge Studio, April support, a PO reference, and a requested 32 hours at the approved $150 rate.',
+  },
+  {
+    Icon: DocumentSearchIcon,
+    title: 'Check the sources',
+    copy: 'Compare the customer record, billing terms, service period, PO, approved time record, required fields, arithmetic, and duplicate history.',
+  },
+  {
+    Icon: ClipboardAlertIcon,
+    title: 'Record what is missing',
+    copy: 'The approved time record is not in the source folder. Note the gap, ask its named owner, and keep the draft out of the approval queue until it is resolved.',
+  },
+  {
+    Icon: DocumentSendIcon,
+    title: 'Hand off for approval',
+    copy: 'Once the source is confirmed, attach its link and route the complete draft to your finance reviewer. Your authorized approver decides whether it is approved and released.',
   },
 ];
 
@@ -146,22 +177,12 @@ export function HomePage() {
           </div>
           <div className="workflow-example-layout">
             <ol className="workflow-example-steps">
-              <li>
-                <span className="workflow-example-number">01</span>
-                <div><h3>Receive the billing details</h3><p>The queue shows Cedar Ridge Studio, April support, a PO reference, and a requested 32 hours at the approved $150 rate.</p></div>
-              </li>
-              <li>
-                <span className="workflow-example-number">02</span>
-                <div><h3>Check the sources</h3><p>Compare the customer record, billing terms, service period, PO, approved time record, required fields, arithmetic, and duplicate history.</p></div>
-              </li>
-              <li>
-                <span className="workflow-example-number">03</span>
-                <div><h3>Record what is missing</h3><p>The approved time record is not in the source folder. Note the gap, ask its named owner, and keep the draft out of the approval queue until it is resolved.</p></div>
-              </li>
-              <li>
-                <span className="workflow-example-number">04</span>
-                <div><h3>Hand off for approval</h3><p>Once the source is confirmed, attach its link and route the complete draft to your finance reviewer. Your authorized approver decides whether it is approved and released.</p></div>
-              </li>
+              {invoiceWorkflowSteps.map(({ Icon, title, copy }) => (
+                <li key={title}>
+                  <span className="workflow-example-icon" aria-hidden="true"><Icon /></span>
+                  <div><h3>{title}</h3><p>{copy}</p></div>
+                </li>
+              ))}
             </ol>
 
             <aside className="invoice-sample" aria-label="Fictional invoice draft example">

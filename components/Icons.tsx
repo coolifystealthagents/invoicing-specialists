@@ -70,3 +70,42 @@ export function EvidenceIcon() {
     </svg>
   );
 }
+
+export function InboxReceiveIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M4 12h4l2 3h4l2-3h4v8H4zM4 12l2-7h12l2 7" />
+      <path d="M12 3v7m-3-3 3 3 3-3" />
+    </svg>
+  );
+}
+
+export function DocumentSearchIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M5 3h9l4 4v5M14 3v5h5M5 3v18h7" />
+      <circle cx="16" cy="16" r="3.25" />
+      <path d="m18.5 18.5 2.5 2.5" />
+    </svg>
+  );
+}
+
+export function ClipboardAlertIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M9 4H6v17h12v-7M9 4a2 2 0 0 1 4 0h3v6M9 4h4" />
+      <path d="M10 10h3M10 14h2" />
+      <path d="M18 11.5v4m0 2.5v.1" />
+      <circle cx="18" cy="15.5" r="5" />
+    </svg>
+  );
+}
+
+export function DocumentSendIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M4 3h9l4 4v5M13 3v5h5M4 3v18h8" />
+      <path d="M11 16h9m-4-4 4 4-4 4" />
+    </svg>
+  );
+}
