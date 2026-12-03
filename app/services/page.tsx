@@ -1,5 +1,5 @@
 
-import { WorkSample } from '@/components/WorkSample';
+import { ServiceCatalog } from '@/components/ServiceCatalog';
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -106,61 +106,9 @@ export default function ServicesPage() {
           </figcaption>
       </figure>
     </header>
-    <WorkSample directory />
+    <ServiceCatalog directory notes={Object.fromEntries(Object.entries(serviceContext).map(([slug, v]) => [slug, v.bestFor + " " + v.boundary]))} />
 
-      <section
-        id="service-collection"
-        className="content-wrap service-collection"
-        aria-labelledby="service-collection-title"
-      >
-        <div className="service-collection-heading">
-          <p className="eyebrow">Complete service collection</p>
-          <div className="service-collection-copy">
-            <h2 id="service-collection-title">
-              Select the lane that matches the bottleneck.
-            </h2>
-            <p className="service-collection-intro">
-              Start with the part of billing that slows your team down, whether
-              that’s preparing invoice drafts, tracking billing dates, or
-              gathering supporting documents. Use the ‘Best for’ and ‘Decision
-              boundary’ notes below to see what each specialist handles and
-              where your finance team takes over.
-            </p>
-          </div>
-        </div>
-        <div className="service-collection-list">
-          {site.services.map((service) => {
-            const context = serviceContext[service.slug];
-            return (
-              <article className="service-collection-card" key={service.slug}>
-                <div>
-                  <p className="service-fit">Best for</p>
-                  <p>{context.bestFor}</p>
-                </div>
-                <div>
-                  <h3>{service.name}</h3>
-                  <p>{service.short}</p>
-                  <ul>
-                    {service.tasks.map((task) => (
-                      <li key={task}>{task}</li>
-                    ))}
-                  </ul>
-                </div>
-                <div className="service-boundary">
-                  <strong>Decision boundary</strong>
-                  <p>{context.boundary}</p>
-                  <Link
-                    className="text-link"
-                    href={`/services/${service.slug}`}
-                  >
-                    Review this service <ArrowIcon />
-                  </Link>
-                </div>
-              </article>
-            );
-          })}
-        </div>
-      </section>
+
 
       <section className="section method service-choice">
         <div>

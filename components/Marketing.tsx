@@ -1,3 +1,4 @@
+import { ServiceCatalog, SelectionGuide } from '@/components/ServiceCatalog';
 
 import { WorkSample } from '@/components/WorkSample';
 import Image from 'next/image';
@@ -80,21 +81,6 @@ const invoiceWorkflowSteps = [
   },
 ];
 
-function ServiceCards() {
-  return (
-    <div className="service-grid">
-      {site.services.map((service) => (
-        <Link className="service-card" href={`/services/${service.slug}`} key={service.slug}>
-          <h3>{service.name}</h3>
-          <p>{service.short}</p>
-          <p className="service-card-detail">{serviceCardDetails[service.slug]}</p>
-          <span className="text-link">Explore the role <ArrowIcon /></span>
-        </Link>
-      ))}
-    </div>
-  );
-}
-
 function Latest() {
   return (
     <div className="article-grid">
@@ -164,16 +150,8 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className="section services" aria-labelledby="home-services-title">
-        <div className="home-section-inner">
-          <div className="section-heading">
-            <p className="eyebrow">Published services</p>
-            <h2 id="home-services-title">Choose the billing work you can delegate.</h2>
-            <p>Start with one repeatable task. Keep the source, owner, and next review easy to see.</p>
-          </div>
-          <ServiceCards />
-        </div>
-      </section>
+      <ServiceCatalog notes={serviceCardDetails} />
+    <SelectionGuide />
 
       <section className="section workflow-example" aria-labelledby="workflow-example-title">
         <div className="home-section-inner">

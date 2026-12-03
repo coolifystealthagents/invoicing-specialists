@@ -1,3 +1,4 @@
+import { ServiceExample } from '@/components/ServiceCatalog';
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -89,6 +90,7 @@ export default async function ServicePage({
           />
         </div>
       </header>
+      <ServiceExample slug={slug} />
 
       <section className="content-wrap service-detail">
         <section className="service-overview-grid" aria-labelledby="service-overview-title">
