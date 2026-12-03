@@ -1,3 +1,10 @@
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("/fonts/instrument-sans/latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
 body[data-edition="invoicingspecialists"] {
   --brand: #8a412c;
   --paper: #fbf2df;
@@ -6,7 +13,7 @@ body[data-edition="invoicingspecialists"] {
   --foot: #46271d;
   --edge: #e4b077;
   --corner: 1px;
-  --headline: Georgia, serif;
+  --headline: "Instrument Sans", Arial, sans-serif;
 }
 body[data-edition] {
   --primary: var(--brand) !important;
@@ -96,3 +103,23 @@ body[data-edition] .site-footer-bottom .site-footer-domain { color: #fff7e7; }
 body[data-edition] .site-footer-description,
 body[data-edition] .site-footer-bottom p { color: #ead9c6; }
 body[data-edition] .site-footer-powered { color: #f1bd8a; }
+
+/* Use the editorial typeface throughout shared navigation and page content. */
+body[data-edition] {
+  --display: var(--headline) !important;
+  --body: var(--headline) !important;
+  font-family: var(--headline);
+}
+body[data-edition] :is(h1,h2,h3,h4,h5,h6,p,a,li,dt,dd,blockquote,figcaption,
+  label,input,button,select,textarea,summary,small,th,td,strong,em,nav span,
+  header span,footer span,.eyebrow,.kicker) {
+  font-family: var(--headline) !important;
+}
+body[data-edition] main[data-work-design] > .art-hero h1 {
+  font-weight: 600;
+  letter-spacing: -.041em;
+}
+body[data-edition] main[data-work-design] .art-copy h1 em {
+  font-style: normal;
+  font-weight: inherit;
+}
