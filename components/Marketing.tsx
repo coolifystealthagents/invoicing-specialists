@@ -1,3 +1,5 @@
+
+import { WorkSample } from '@/components/WorkSample';
 import Image from 'next/image';
 import Link from 'next/link';
 import { site } from '@/lib/site';
@@ -112,7 +114,7 @@ export function HomePage() {
   const featuredReview = proof.reviews[0];
 
   return (
-    <main className={`home design-${site.design}`}>
+    <main data-work-design="invoicingspecialists" className={`home design-${site.design}`}>
       <section className="hero" aria-labelledby="home-hero-title">
         <div className="hero-copy">
           <p className="eyebrow">{site.eyebrow}</p>
@@ -137,6 +139,7 @@ export function HomePage() {
           <div className="hero-label"><SparkIcon /><span>Preparation stays separate from approval.</span></div>
         </div>
       </section>
+    <WorkSample />
 
       <section className="section intro" aria-labelledby="billing-capacity-title">
         <div className="intro-label"><p className="eyebrow">Specialist support shaped around invoice work</p></div>

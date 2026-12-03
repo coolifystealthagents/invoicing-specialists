@@ -1,3 +1,5 @@
+
+import { WorkSample } from '@/components/WorkSample';
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -77,7 +79,7 @@ const faqs = [
 
 export default function ServicesPage() {
   return (
-    <main className="services-index-page">
+    <main data-work-design="invoicingspecialists" className="services-index-page">
       <header className="services-index-hero">
         <div className="services-index-copy">
           <p className="eyebrow">Invoicing support services</p>
@@ -110,6 +112,7 @@ export default function ServicesPage() {
           </figcaption>
         </figure>
       </header>
+    <WorkSample directory />
 
       <section
         id="service-collection"
