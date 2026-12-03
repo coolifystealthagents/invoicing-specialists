@@ -80,8 +80,8 @@ const faqs = [
 export default function ServicesPage() {
   return (
     <main data-work-design="invoicingspecialists" className="services-index-page">
-      <header className="services-index-hero">
-        <div className="services-index-copy">
+      <header className="art-hero">
+      <div className="art-copy">
           <p className="eyebrow">Invoicing support services</p>
           <h1>A service system for reviewable invoice work.</h1>
           <p>
@@ -98,20 +98,14 @@ export default function ServicesPage() {
             </a>
           </div>
         </div>
-        <figure className="services-index-visual">
-          <Image
-            src="/editorial/services-invoicing-workflow-hero.webp"
-            alt="Two finance colleagues review invoices together at a modern office desk"
-            fill
-            preload
-            sizes="(max-width: 900px) 100vw, 48vw"
-          />
-          <figcaption>
+      <figure className="art-photo">
+        <Image src="/brand-studio/services.webp" alt="A date stamp and brass ruler next to an invoice pad" width={1360} height={768} priority sizes="(max-width: 760px) 100vw, 55vw" />
+        <figcaption>
             Approved records move through a defined preparation lane to
             accountable review.
           </figcaption>
-        </figure>
-      </header>
+      </figure>
+    </header>
     <WorkSample directory />
 
       <section

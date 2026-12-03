@@ -115,8 +115,8 @@ export function HomePage() {
 
   return (
     <main data-work-design="invoicingspecialists" className={`home design-${site.design}`}>
-      <section className="hero" aria-labelledby="home-hero-title">
-        <div className="hero-copy">
+      <section className="art-hero" aria-labelledby="home-hero-title">
+      <div className="art-copy">
           <p className="eyebrow">{site.eyebrow}</p>
           <h1 id="home-hero-title">{site.hero} <em>{site.heroAccent}</em></h1>
           <p className="hero-body">
@@ -134,11 +134,11 @@ export function HomePage() {
             ))}
           </div>
         </div>
-        <div className="hero-visual">
-          <Image src={site.heroImage} alt={site.heroAlt} fill preload sizes="(max-width: 900px) 100vw, min(44vw, 760px)" />
-          <div className="hero-label"><SparkIcon /><span>Preparation stays separate from approval.</span></div>
-        </div>
-      </section>
+      <figure className="art-photo">
+        <Image src="/brand-studio/cover.webp" alt="A copper adding machine and a curling strip of billing paper" width={1360} height={768} priority sizes="(max-width: 760px) 100vw, 55vw" />
+        <figcaption><SparkIcon /><span>Preparation stays separate from approval.</span></figcaption>
+      </figure>
+    </section>
     <WorkSample />
 
       <section className="section intro" aria-labelledby="billing-capacity-title">
