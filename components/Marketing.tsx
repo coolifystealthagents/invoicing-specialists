@@ -61,23 +61,23 @@ const engagementSteps = [
 const invoiceWorkflowSteps = [
   {
     Icon: InboxReceiveIcon,
-    title: 'Receive the billing details',
-    copy: 'The queue shows Cedar Ridge Studio, April support, a PO reference, and a requested 32 hours at the approved $150 rate.',
+    title: 'Identify the delivery',
+    copy: 'Cedar Ridge Studio ordered eight units under PO CR-204. The dispatch log records delivery on April 12.',
   },
   {
     Icon: DocumentSearchIcon,
-    title: 'Check the sources',
-    copy: 'Compare the customer record, billing terms, service period, PO, approved time record, required fields, arithmetic, and duplicate history.',
+    title: 'Check the receiving record',
+    copy: 'The order requires a signed receipt. The dispatch timestamp shows when the goods left but it does not show who accepted them.',
   },
   {
     Icon: ClipboardAlertIcon,
-    title: 'Record what is missing',
-    copy: 'The approved time record is not in the source folder. Note the gap, ask its named owner, and keep the draft out of the approval queue until it is resolved.',
+    title: 'Request the signed receipt',
+    copy: 'Ask the dispatch coordinator for the signed copy. Record the request against CR-204 and keep the invoice on hold.',
   },
   {
     Icon: DocumentSendIcon,
     title: 'Hand off for approval',
-    copy: 'Once the source is confirmed, attach its link and route the complete draft to your finance reviewer. Your authorized approver decides whether it is approved and released.',
+    copy: 'Attach the signed receipt and match its delivered quantity to the order. If the quantities differ, send the discrepancy to the account owner before finance reviews the bill.',
   },
 ];
 
@@ -157,8 +157,8 @@ export function HomePage() {
         <div className="home-section-inner">
           <div className="section-heading">
             <p className="eyebrow">A fictional example</p>
-            <h2 id="workflow-example-title">From billing details to a finance-ready draft.</h2>
-            <p>Here is how a recurring invoice can move through a documented handoff while the approval boundary stays clear.</p>
+            <h2 id="workflow-example-title">A delivery is complete, but the signed receipt is missing.</h2>
+            <p>See how the billing desk can trace a missing receipt without sending an unsupported invoice.</p>
           </div>
           <div className="workflow-example-layout">
             <ol className="workflow-example-steps">
@@ -170,16 +170,16 @@ export function HomePage() {
               ))}
             </ol>
 
-            <aside className="invoice-sample" aria-label="Fictional invoice draft example">
-              <div className="invoice-sample-topline"><span>Draft review</span><span>Fictional data</span></div>
-              <div className="invoice-sample-title"><div><p className="eyebrow">Cedar Ridge Studio</p><h3>Invoice draft</h3></div><span className="invoice-status">Held · source needed</span></div>
+            <aside className="invoice-sample" aria-label="Example delivery hold record">
+              <div className="invoice-sample-topline"><span>Delivery review</span><span>Fictional data</span></div>
+              <div className="invoice-sample-title"><div><p className="eyebrow">Cedar Ridge Studio</p><h3>Delivery hold</h3></div><span className="invoice-status">Held · source needed</span></div>
               <dl className="invoice-sample-fields">
-                <div><dt>Service period</dt><dd>April 1 to 30</dd></div>
+                <div><dt>Dispatch date</dt><dd>April 12</dd></div>
                 <div><dt>Purchase order</dt><dd>CR-204</dd></div>
-                <div><dt>Requested work</dt><dd>32 hours × $150</dd></div>
-                <div><dt>Provisional subtotal</dt><dd>$4,800.00</dd></div>
+                <div><dt>Quantity dispatched</dt><dd>8 units</dd></div>
+                <div><dt>Evidence needed</dt><dd>Signed receipt</dd></div>
               </dl>
-              <div className="invoice-exception"><strong>Open exception</strong><p>Approved time record not received. Project owner to confirm before finance review.</p></div>
+              <div className="invoice-exception"><strong>Open exception</strong><p>Dispatch coordinator to obtain the signed receipt. Billing to confirm the accepted quantity before routing the invoice.</p></div>
               <p className="invoice-sample-foot">Specialist prepares and documents. Finance decides and releases.</p>
             </aside>
           </div>

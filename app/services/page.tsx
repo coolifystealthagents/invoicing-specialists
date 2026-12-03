@@ -157,12 +157,11 @@ export default function ServicesPage() {
             work, record exceptions, review recurring gaps, and expand only when
             the acceptance standard is stable.
           </p>
-          <h3>Measure the workflow, not activity theater</h3>
+          <h3>Track what delays billing</h3>
           <p>
             Useful measures include queue age, missing inputs, first-pass
             completeness, exception categories, reviewer turnaround, delivery
-            evidence, and ownership gaps. These signals help improve the process
-            without inventing unsupported performance promises.
+            evidence, and ownership gaps. Use these measures to decide whether the next fix belongs with the project owner, billing desk or approver.
           </p>
         </div>
       </section>

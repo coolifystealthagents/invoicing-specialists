@@ -56,7 +56,7 @@ export default async function ServicePage({
   });
 
   return (
-    <main className="service-detail-page">
+    <main data-service-guide="" className="service-detail-page">
       <nav className="service-breadcrumbs" aria-label="Breadcrumb">
         <ol>
           <li><Link href="/">Home</Link></li>
