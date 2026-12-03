@@ -83,3 +83,16 @@ body[data-edition] .art-photo figcaption svg{width:16px;height:16px;vertical-ali
 
 body[data-edition]{--secondary:var(--wash)!important;--accent:var(--edge)!important}
 body[data-edition] main .service-collection-list {border-top:3px double #98674e}body[data-edition] main .service-collection-card {border-bottom:1px dashed #af8465;border-radius:0;background:#fffbf1}body[data-edition] main .service-choice, body[data-edition] main .workflow-example {background-color:#eee2ce}body[data-edition] main .service-fit {color:#753b26}body[data-edition] main .section.journal .article-card {border-bottom:2px solid #946543}
+@media (min-width: 761px) {
+  body[data-edition="invoicingspecialists"] main[data-work-design] > .art-hero { grid-template-columns: 1.25fr 1fr; }
+  body[data-edition="invoicingspecialists"] main[data-work-design] > .art-hero h1 {
+    max-width: 100%;
+    font-size: clamp(2.35rem, 3.65vw, 3.8rem);
+    line-height: 1.055;
+  }
+}
+body[data-edition] .site-footer-brand-link,
+body[data-edition] .site-footer-bottom .site-footer-domain { color: #fff7e7; }
+body[data-edition] .site-footer-description,
+body[data-edition] .site-footer-bottom p { color: #ead9c6; }
+body[data-edition] .site-footer-powered { color: #f1bd8a; }
