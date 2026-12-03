@@ -1,231 +1,231 @@
 {
   "edits": {
     "/blog/inv-capacity-plan": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you plan Invoicing And Billing Operations Capacity From Queue Demand? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/blog/inv-cross-team-escalation": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you route Cross-Team Invoicing And Billing Operations Escalations to One Owner? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/blog/invoicingspecialists-protect-billing-status-reporting-queue-coverage-during-leave-and-turnover-2026-11-01": {
       "title": "Protect billing status reporting queue coverage during leave and turnover (Nov 1, 2026 edition)",
-      "description": "Coverage for billing status reporting queue during leave depends on whether the process or only one person holds the context."
+      "description": "How do you protect billing status reporting queue coverage during leave and turnover? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/blog/invoicingspecialists-turn-a-customer-billing-records-queue-backlog-into-a-dated-work-plan-2026-11-01": {
-      "description": "Each customer billing records queue shift should end with a dated handoff that names what moved, what stalled, and who owns the next check."
+      "description": "How do you turn a customer billing records queue backlog into a dated work plan? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/blog/invoicingspecialists-decide-what-a-va-may-send-on-invoice-quality-review-queue-without-a-second-review-2026-11-01": {
       "title": "Decide what a VA may send on invoice quality review queue without a second review (Nov 1, 2026 edition)",
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you decide what a VA may send on invoice quality review queue without a second review? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/blog/invoicingspecialists-coach-a-specialist-through-a-supporting-documentation-queue-near-miss-2026-11-01": {
-      "description": "A near miss on supporting documentation queue is cheap evidence when the team writes down what almost went wrong and which check caught it."
+      "description": "How do you coach a specialist through a supporting documentation queue near miss? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/blog/invoicingspecialists-prepare-billing-schedule-queue-work-for-month-end-without-a-scramble-2026-11-01": {
       "title": "Prepare billing schedule queue work for month-end without a scramble (Nov 1, 2026 edition)",
-      "description": "Verification for billing schedule queue means looking at the ledger, schedule, record, or assignment that the work was supposed to affect."
+      "description": "How do you prepare billing schedule queue work for month-end without a scramble? Keep the portal response, the affected line and the corrected submission together."
     },
     "/blog/invoicingspecialists-keep-invoice-draft-queue-evidence-durable-when-the-systems-change-2026-11-01": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you keep invoice draft queue evidence durable when the systems change? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/blog/invoicingspecialists-build-an-exception-code-list-the-billing-status-reporting-team-will-use-2026-11-01": {
       "title": "Build an exception code list the billing status reporting team will use (Nov 1, 2026 edition)",
-      "description": "An exception code list only helps billing status reporting when two people apply the same code to the same facts."
+      "description": "How do you build an exception code list the billing status reporting team will use? Keep the portal response, the affected line and the corrected submission together."
     },
     "/blog/invoicingspecialists-sample-customer-billing-records-quality-weekly-not-only-volume-2026-11-01": {
       "title": "Sample customer billing records quality weekly, not only volume (Nov 1, 2026 edition)",
-      "description": "A quality sample for customer billing records has to test the evidence, not only the count of items that moved."
+      "description": "How do you sample customer billing records quality weekly, not only volume? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/blog/invoicingspecialists-resolve-a-conflicting-invoice-quality-review-record-without-erasing-history-2026-11-01": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you resolve a conflicting invoice quality review record without erasing history? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/blog/invoicingspecialists-cut-rework-at-the-supporting-documentation-handoff-with-a-two-field-check-2026-11-01": {
-      "description": "Each supporting documentation shift should end with a dated handoff that names what moved, what stalled, and who owns the next check."
+      "description": "How do you cut rework at the supporting documentation handoff with a two-field check? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/blog/invoicingspecialists-write-the-billing-schedule-intake-note-that-survives-a-later-review-2026-11-01": {
       "title": "Write the billing schedule intake note that survives a later review (Nov 1, 2026 edition)",
-      "description": "The intake note is the part of billing schedule that later reviewers rely on most, and it is usually the part that gets shortened first."
+      "description": "How do you write the billing schedule intake note that survives a later review? Keep the portal response, the affected line and the corrected submission together."
     },
     "/blog/invoicingspecialists-map-the-invoice-draft-decision-to-one-accountable-owner-2026-11-01": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you map the invoice draft decision to one accountable owner? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/blog/invoicingspecialists-protect-billing-status-reporting-queue-coverage-during-leave-and-turnover-2026-11-02": {
-      "description": "Coverage for billing status reporting queue during leave depends on whether the process or only one person holds the context."
+      "description": "How do you protect billing status reporting queue coverage during leave and turnover? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/blog/invoicingspecialists-turn-a-customer-billing-records-queue-backlog-into-a-dated-work-plan-2026-11-02": {
-      "description": "Each customer billing records queue shift should end with a dated handoff that names what moved, what stalled, and who owns the next check."
+      "description": "How do you turn a customer billing records queue backlog into a dated work plan? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/blog/invoicingspecialists-decide-what-a-va-may-send-on-invoice-quality-review-queue-without-a-second-review-2026-11-02": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you decide what a VA may send on invoice quality review queue without a second review? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/blog/invoicingspecialists-coach-a-specialist-through-a-supporting-documentation-queue-near-miss-2026-11-02": {
-      "description": "A near miss on supporting documentation queue is cheap evidence when the team writes down what almost went wrong and which check caught it."
+      "description": "How do you coach a specialist through a supporting documentation queue near miss? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/blog/invoicingspecialists-prepare-billing-schedule-queue-work-for-month-end-without-a-scramble-2026-11-02": {
       "title": "Prepare billing schedule queue work for month-end without a scramble (Nov 2, 2026 edition)",
-      "description": "Verification for billing schedule queue means looking at the ledger, schedule, record, or assignment that the work was supposed to affect."
+      "description": "How do you prepare billing schedule queue work for month-end without a scramble? Keep the portal response, the affected line and the corrected submission together."
     },
     "/blog/invoicingspecialists-keep-invoice-draft-queue-evidence-durable-when-the-systems-change-2026-11-02": {
       "title": "Keep invoice draft queue evidence durable when the systems change (Nov 2, 2026 edition)",
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you keep invoice draft queue evidence durable when the systems change? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/blog/invoicingspecialists-build-an-exception-code-list-the-billing-status-reporting-team-will-use-2026-11-02": {
       "title": "Build an exception code list the billing status reporting team will use (Nov 2, 2026 edition)",
-      "description": "An exception code list only helps billing status reporting when two people apply the same code to the same facts."
+      "description": "How do you build an exception code list the billing status reporting team will use? Keep the portal response, the affected line and the corrected submission together."
     },
     "/blog/invoicingspecialists-sample-customer-billing-records-quality-weekly-not-only-volume-2026-11-02": {
       "title": "Sample customer billing records quality weekly, not only volume (Nov 2, 2026 edition)",
-      "description": "A quality sample for customer billing records has to test the evidence, not only the count of items that moved."
+      "description": "How do you sample customer billing records quality weekly, not only volume? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/blog/invoicingspecialists-resolve-a-conflicting-invoice-quality-review-record-without-erasing-history-2026-11-02": {
       "title": "Resolve a conflicting invoice quality review record without erasing history (Nov 2, 2026 edition)",
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you resolve a conflicting invoice quality review record without erasing history? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/blog/invoicingspecialists-cut-rework-at-the-supporting-documentation-handoff-with-a-two-field-check-2026-11-02": {
       "title": "Cut rework at the supporting documentation handoff with a two-field check (Nov 2, 2026 edition)",
-      "description": "Each supporting documentation shift should end with a dated handoff that names what moved, what stalled, and who owns the next check."
+      "description": "How do you cut rework at the supporting documentation handoff with a two-field check? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/blog/invoicingspecialists-write-the-billing-schedule-intake-note-that-survives-a-later-review-2026-11-02": {
       "title": "Write the billing schedule intake note that survives a later review (Nov 2, 2026 edition)",
-      "description": "The intake note is the part of billing schedule that later reviewers rely on most, and it is usually the part that gets shortened first."
+      "description": "How do you write the billing schedule intake note that survives a later review? Keep the portal response, the affected line and the corrected submission together."
     },
     "/blog/invoicingspecialists-map-the-invoice-draft-decision-to-one-accountable-owner-2026-11-02": {
       "title": "Map the invoice draft decision to one accountable owner (Nov 2, 2026 edition)",
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you map the invoice draft decision to one accountable owner? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/blog/invoicingspecialists-prepare-billing-schedule-queue-work-for-month-end-without-a-scramble-2026-11-03": {
-      "description": "Verification for billing schedule queue means looking at the ledger, schedule, record, or assignment that the work was supposed to affect."
+      "description": "How do you prepare billing schedule queue work for month-end without a scramble? Keep the portal response, the affected line and the corrected submission together."
     },
     "/blog/invoicingspecialists-keep-invoice-draft-queue-evidence-durable-when-the-systems-change-2026-11-03": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you keep invoice draft queue evidence durable when the systems change? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/blog/invoicingspecialists-build-an-exception-code-list-the-billing-status-reporting-team-will-use-2026-11-03": {
-      "description": "An exception code list only helps billing status reporting when two people apply the same code to the same facts."
+      "description": "How do you build an exception code list the billing status reporting team will use? Keep the portal response, the affected line and the corrected submission together."
     },
     "/blog/invoicingspecialists-sample-customer-billing-records-quality-weekly-not-only-volume-2026-11-03": {
-      "description": "A quality sample for customer billing records has to test the evidence, not only the count of items that moved."
+      "description": "How do you sample customer billing records quality weekly, not only volume? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/blog/invoicingspecialists-resolve-a-conflicting-invoice-quality-review-record-without-erasing-history-2026-11-03": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you resolve a conflicting invoice quality review record without erasing history? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/blog/invoicingspecialists-cut-rework-at-the-supporting-documentation-handoff-with-a-two-field-check-2026-11-03": {
-      "description": "Each supporting documentation shift should end with a dated handoff that names what moved, what stalled, and who owns the next check."
+      "description": "How do you cut rework at the supporting documentation handoff with a two-field check? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/blog/invoicingspecialists-write-the-billing-schedule-intake-note-that-survives-a-later-review-2026-11-03": {
-      "description": "The intake note is the part of billing schedule that later reviewers rely on most, and it is usually the part that gets shortened first."
+      "description": "How do you write the billing schedule intake note that survives a later review? Keep the portal response, the affected line and the corrected submission together."
     },
     "/blog/invoicingspecialists-map-the-invoice-draft-decision-to-one-accountable-owner-2026-11-03": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you map the invoice draft decision to one accountable owner? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/blog/invoicingspecialists-prepare-billing-schedule-queue-work-for-month-end-without-a-scramble": {
-      "description": "Verification for billing schedule queue means looking at the ledger, schedule, record, or assignment that the work was supposed to affect."
+      "description": "How do you prepare billing schedule queue work for month-end without a scramble? Keep the portal response, the affected line and the corrected submission together."
     },
     "/blog/invoicingspecialists-keep-invoice-draft-queue-evidence-durable-when-the-systems-change": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you keep invoice draft queue evidence durable when the systems change? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/blog/invoicingspecialists-build-an-exception-code-list-the-billing-status-reporting-team-will-use": {
-      "description": "An exception code list only helps billing status reporting when two people apply the same code to the same facts."
+      "description": "How do you build an exception code list the billing status reporting team will use? Keep the portal response, the affected line and the corrected submission together."
     },
     "/blog/invoicingspecialists-sample-customer-billing-records-quality-weekly-not-only-volume": {
-      "description": "A quality sample for customer billing records has to test the evidence, not only the count of items that moved."
+      "description": "How do you sample customer billing records quality weekly, not only volume? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/blog/invoicingspecialists-resolve-a-conflicting-invoice-quality-review-record-without-erasing-history": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you resolve a conflicting invoice quality review record without erasing history? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/blog/invoicingspecialists-cut-rework-at-the-supporting-documentation-handoff-with-a-two-field-check": {
-      "description": "Each supporting documentation shift should end with a dated handoff that names what moved, what stalled, and who owns the next check."
+      "description": "How do you cut rework at the supporting documentation handoff with a two-field check? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/blog/invoicingspecialists-write-the-billing-schedule-intake-note-that-survives-a-later-review": {
-      "description": "The intake note is the part of billing schedule that later reviewers rely on most, and it is usually the part that gets shortened first."
+      "description": "How do you write the billing schedule intake note that survives a later review? Keep the portal response, the affected line and the corrected submission together."
     },
     "/blog/invoicingspecialists-map-the-invoice-draft-decision-to-one-accountable-owner": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you map the invoice draft decision to one accountable owner? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/blog/prepare-billing-schedule-queue-work-for-month-end-without-a-scramble-for-the-november-review": {
-      "description": "Verification for billing schedule queue means looking at the ledger, schedule, record, or assignment that the work was supposed to affect."
+      "description": "How do you prepare billing schedule queue work for month-end without a scramble? Keep the portal response, the affected line and the corrected submission together."
     },
     "/blog/keep-invoice-draft-queue-evidence-durable-when-the-systems-change-for-the-november-review": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you keep invoice draft queue evidence durable when the systems change? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/blog/build-an-exception-code-list-the-billing-status-reporting-team-will-use-for-the-november-review": {
-      "description": "An exception code list only helps billing status reporting when two people apply the same code to the same facts."
+      "description": "How do you build an exception code list the billing status reporting team will use? Keep the portal response, the affected line and the corrected submission together."
     },
     "/blog/sample-customer-billing-records-quality-weekly-not-only-volume-for-the-november-review": {
-      "description": "A quality sample for customer billing records has to test the evidence, not only the count of items that moved."
+      "description": "How do you sample customer billing records quality weekly, not only volume? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/blog/resolve-a-conflicting-invoice-quality-review-record-without-erasing-history-for-the-november-review": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you resolve a conflicting invoice quality review record without erasing history? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/blog/cut-rework-at-the-supporting-documentation-handoff-with-a-two-field-check-for-the-november-review": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you cut rework at the supporting documentation handoff with a two-field check? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/blog/write-the-billing-schedule-intake-note-that-survives-a-later-review-for-the-november-review": {
-      "description": "The intake note is the part of billing schedule that later reviewers rely on most, and it is usually the part that gets shortened first."
+      "description": "How do you write the billing schedule intake note that survives a later review? Keep the portal response, the affected line and the corrected submission together."
     },
     "/blog/map-the-invoice-draft-decision-to-one-accountable-owner-for-the-november-review": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you map the invoice draft decision to one accountable owner? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/research/customer-billing-records-source-quality-audit-17": {
-      "summary": "Have two reviewers assess the same sample using a shared checklist. Report missing evidence and disagreements alongside the result."
+      "summary": "Which sources can a reviewer trust for customer billing records? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/research/supporting-documentation-handoff-reliability-brief-9": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Where do handoffs break down in supporting documentation? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/research/invoice-draft-preparation-workflow-boundary-review-1": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Which decisions in invoice draft preparation need approval? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/research/billing-status-reporting-exception-pattern-study-18": {
-      "summary": "Sample routine cases and exceptions separately. Check whether each exception has a source, an owner and a recorded decision."
+      "summary": "Which exceptions recur in billing status reporting? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/research/invoice-quality-review-review-consistency-report-10": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Do two reviewers reach the same conclusion about invoice quality review? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/research/billing-schedule-support-source-quality-audit-2": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Which sources can a reviewer trust for billing schedule support? Compare the agreed service period and billing date before carrying an item into the next run."
     },
     "/research/invoice-draft-preparation-handoff-reliability-brief-19": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Where do handoffs break down in invoice draft preparation? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/research/customer-billing-records-workflow-boundary-review-11": {
       "summary": "Define the sample and review period first. Record what can be verified from the source and report missing evidence separately."
     },
     "/research/supporting-documentation-exception-pattern-study-3": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Which exceptions recur in supporting documentation? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/research/billing-schedule-support-review-consistency-report-20": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Do two reviewers reach the same conclusion about billing schedule support? Compare the agreed service period and billing date before carrying an item into the next run."
     },
     "/research/billing-status-reporting-source-quality-audit-12": {
-      "summary": "Have two reviewers assess the same sample using a shared checklist. Report missing evidence and disagreements alongside the result."
+      "summary": "Which sources can a reviewer trust for billing status reporting? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/research/invoice-quality-review-handoff-reliability-brief-4": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Where do handoffs break down in invoice quality review? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/research/invoice-draft-preparation-exception-pattern-study-13": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Which exceptions recur in invoice draft preparation? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/research/customer-billing-records-review-consistency-report-5": {
-      "summary": "Rebuild the measure from its source records for a defined period. Document exclusions and test whether another reviewer reaches the same result."
+      "summary": "Do two reviewers reach the same conclusion about customer billing records? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/research/billing-schedule-support-handoff-reliability-brief-14": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Where do handoffs break down in billing schedule support? Compare the agreed service period and billing date before carrying an item into the next run."
     },
     "/research/billing-status-reporting-workflow-boundary-review-6": {
-      "summary": "Rebuild the measure from its source records for a defined period. Document exclusions and test whether another reviewer reaches the same result."
+      "summary": "Which decisions in billing status reporting need approval? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/research/supporting-documentation-review-consistency-report-15": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Do two reviewers reach the same conclusion about supporting documentation? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/research/invoice-draft-preparation-source-quality-audit-7": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Which sources can a reviewer trust for invoice draft preparation? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/research/invoice-quality-review-workflow-boundary-review-16": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Which decisions in invoice quality review need approval? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/research/billing-schedule-support-exception-pattern-study-8": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Which exceptions recur in billing schedule support? Compare the agreed service period and billing date before carrying an item into the next run."
     },
     "/research/inv-vendor-cycle": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Which sources can a reviewer trust for for Invoicing Specialists's virtual assistant operations team? Match the supplier reference to an approved record. Flag changes in identity, terms or payment instructions."
     },
     "/research/invoicingspecialists-can-the-customer-billing-records-report-be-reproduced-from-its-sources-2026-11-01": {
       "title": "Can the customer billing records report be reproduced from its sources? (Nov 1, 2026 edition)"
@@ -244,88 +244,88 @@
     },
     "/research/invoicingspecialists-can-the-customer-billing-records-report-be-reproduced-from-its-sources-2026-11-02": {
       "title": "Can the customer billing records report be reproduced from its sources? (Nov 2, 2026 edition)",
-      "summary": "Have two reviewers assess the same sample using a shared checklist. Report missing evidence and disagreements alongside the result."
+      "summary": "Can the customer billing records report be reproduced from its sources? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/research/invoicingspecialists-what-happens-to-invoice-quality-review-coverage-when-the-owner-is-away-2026-11-02": {
       "title": "What happens to invoice quality review coverage when the owner is away? (Nov 2, 2026 edition)",
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Trace the billed items to the source order and check whether any line has already been invoiced. Count eligible records and show how many meet the stated condition."
     },
     "/research/invoicingspecialists-how-old-are-the-exceptions-in-the-supporting-documentation-queue-2026-11-02": {
       "title": "How old are the exceptions in the supporting documentation queue? (Nov 2, 2026 edition)",
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Use the agreement, billing reference and delivery evidence to account for each charge. Compare elapsed time by stage and keep open cases in the sample."
     },
     "/research/invoicingspecialists-where-does-delay-accumulate-in-the-billing-schedule-handoff-2026-11-02": {
       "title": "Where does delay accumulate in the billing schedule handoff? (Nov 2, 2026 edition)",
-      "summary": "Group open items by the time since their last action. Report unresolved cases separately so the longest waits stay visible."
+      "summary": "Keep the portal response, the affected line and the corrected submission together. Compare elapsed time by stage and keep open cases in the sample."
     },
     "/research/invoicingspecialists-how-complete-is-the-evidence-in-the-invoice-draft-record-2026-11-02": {
       "title": "How complete is the evidence in the invoice draft record? (Nov 2, 2026 edition)",
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Trace the billed items to the source order and check whether any line has already been invoiced. Count eligible records and show how many meet the stated condition."
     },
     "/research/invoicingspecialists-how-many-invoice-draft-queue-exceptions-lack-a-reversible-record-2026-11-03": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Trace the billed items to the source order and check whether any line has already been invoiced. Count eligible records and show how many meet the stated condition."
     },
     "/research/invoicingspecialists-how-reproducible-is-the-billing-status-reporting-report-from-its-source-extracts-2026-11-03": {
       "title": "How reproducible is the billing status report from its source extracts?",
-      "summary": "Have two reviewers assess the same sample using a shared checklist. Report missing evidence and disagreements alongside the result."
+      "summary": "How reproducible is the billing status reporting report from its source extracts? Keep the portal response, the affected line and the corrected submission together."
     },
     "/research/invoicingspecialists-can-the-customer-billing-records-report-be-reproduced-from-its-sources-2026-11-03": {
-      "summary": "Have two reviewers assess the same sample using a shared checklist. Report missing evidence and disagreements alongside the result."
+      "summary": "Can the customer billing records report be reproduced from its sources? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/research/invoicingspecialists-what-happens-to-invoice-quality-review-coverage-when-the-owner-is-away-2026-11-03": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Trace the billed items to the source order and check whether any line has already been invoiced. Count eligible records and show how many meet the stated condition."
     },
     "/research/invoicingspecialists-how-old-are-the-exceptions-in-the-supporting-documentation-queue-2026-11-03": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Use the agreement, billing reference and delivery evidence to account for each charge. Compare elapsed time by stage and keep open cases in the sample."
     },
     "/research/invoicingspecialists-where-does-delay-accumulate-in-the-billing-schedule-handoff-2026-11-03": {
-      "summary": "Group open items by the time since their last action. Report unresolved cases separately so the longest waits stay visible."
+      "summary": "Keep the portal response, the affected line and the corrected submission together. Compare elapsed time by stage and keep open cases in the sample."
     },
     "/research/invoicingspecialists-how-complete-is-the-evidence-in-the-invoice-draft-record-2026-11-03": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Trace the billed items to the source order and check whether any line has already been invoiced. Count eligible records and show how many meet the stated condition."
     },
     "/research/invoicingspecialists-how-many-invoice-draft-queue-exceptions-lack-a-reversible-record": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Trace the billed items to the source order and check whether any line has already been invoiced. Count eligible records and show how many meet the stated condition."
     },
     "/research/invoicingspecialists-how-reproducible-is-the-billing-status-reporting-report-from-its-source-extracts": {
       "title": "How reproducible is the billing status report from its source extracts?",
-      "summary": "Have two reviewers assess the same sample using a shared checklist. Report missing evidence and disagreements alongside the result."
+      "summary": "How reproducible is the billing status reporting report from its source extracts? Keep the portal response, the affected line and the corrected submission together."
     },
     "/research/invoicingspecialists-can-the-customer-billing-records-report-be-reproduced-from-its-sources": {
-      "summary": "Have two reviewers assess the same sample using a shared checklist. Report missing evidence and disagreements alongside the result."
+      "summary": "Can the customer billing records report be reproduced from its sources? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/research/invoicingspecialists-what-happens-to-invoice-quality-review-coverage-when-the-owner-is-away": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Trace the billed items to the source order and check whether any line has already been invoiced. Count eligible records and show how many meet the stated condition."
     },
     "/research/invoicingspecialists-how-old-are-the-exceptions-in-the-supporting-documentation-queue": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Use the agreement, billing reference and delivery evidence to account for each charge. Compare elapsed time by stage and keep open cases in the sample."
     },
     "/research/invoicingspecialists-where-does-delay-accumulate-in-the-billing-schedule-handoff": {
-      "summary": "Group open items by the time since their last action. Report unresolved cases separately so the longest waits stay visible."
+      "summary": "Keep the portal response, the affected line and the corrected submission together. Compare elapsed time by stage and keep open cases in the sample."
     },
     "/research/invoicingspecialists-how-complete-is-the-evidence-in-the-invoice-draft-record": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Trace the billed items to the source order and check whether any line has already been invoiced. Count eligible records and show how many meet the stated condition."
     },
     "/research/how-stable-is-invoice-draft-queue-coverage-when-one-specialist-is-away-for-the-november-review": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Trace the billed items to the source order and check whether any line has already been invoiced. Count eligible records and show how many meet the stated condition."
     },
     "/research/do-exceptions-in-the-billing-status-reporting-queue-clear-within-one-business-day-for-the-november-review": {
-      "summary": "Sample routine cases and exceptions separately. Check whether each exception has a source, an owner and a recorded decision."
+      "summary": "Do exceptions in the billing status reporting queue clear within one business day, for the November review? Keep the portal response, the affected line and the corrected submission together."
     },
     "/research/can-the-customer-billing-records-report-be-reproduced-from-its-sources-for-the-november-review": {
-      "summary": "Have two reviewers assess the same sample using a shared checklist. Report missing evidence and disagreements alongside the result."
+      "summary": "Can the customer billing records report be reproduced from its sources, for the November review? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/research/what-happens-to-invoice-quality-review-coverage-when-the-owner-is-away-for-the-november-review": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Trace the billed items to the source order and check whether any line has already been invoiced. Count eligible records and show how many meet the stated condition."
     },
     "/research/how-old-are-the-exceptions-in-the-supporting-documentation-queue-for-the-november-review": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Use the agreement, billing reference and delivery evidence to account for each charge. Compare elapsed time by stage and keep open cases in the sample."
     },
     "/research/where-does-delay-accumulate-in-the-billing-schedule-handoff-for-the-november-review": {
-      "summary": "Group open items by the time since their last action. Report unresolved cases separately so the longest waits stay visible."
+      "summary": "Keep the portal response, the affected line and the corrected submission together. Compare elapsed time by stage and keep open cases in the sample."
     },
     "/research/how-complete-is-the-evidence-in-the-invoice-draft-record-for-the-november-review": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Trace the billed items to the source order and check whether any line has already been invoiced. Count eligible records and show how many meet the stated condition."
     }
   },
   "earlier": {
