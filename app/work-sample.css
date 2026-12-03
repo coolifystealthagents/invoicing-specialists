@@ -19,3 +19,15 @@ main .work-sample h2,main .scope-index h2 {font-family:inherit;color:var(--ink);
 .work-sample .aging dl>div{grid-template-columns:85px 1fr}
 .work-sample .aging dd{display:flex;align-items:center;justify-content:space-between;gap:4px;background:transparent;overflow:visible}
 .work-sample .aging dd span{flex:none}.work-sample .aging dd i{border-radius:3px}
+main.home[data-work-design].design-press > .hero {
+  min-height: 0;
+  height: auto;
+  padding-block: clamp(2rem, 4vw, 4rem);
+}
+main.home[data-work-design].design-press .hero h1 em { color: #e6a373; }
+@media (max-width: 760px) {
+  main.home[data-work-design].design-press .hero h1 {
+    font-size: clamp(2.1rem, 8.7vw, 2.5rem);
+    line-height: 1.08;
+  }
+}
