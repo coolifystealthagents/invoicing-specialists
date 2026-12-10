@@ -1,3 +1,5 @@
+import { MappedServiceBrief, NewPublishedService } from "../published-service-catalog";
+import { publishedSlugs, serviceBriefs } from "../published-service-data";
 import { ServiceExample } from '@/components/ServiceCatalog';
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -14,7 +16,7 @@ import {
 } from "@/components/Icons";
 
 export function generateStaticParams() {
-  return site.services.map(({ slug }) => ({ slug }));
+  return [...site.services.map(({ slug }) => ({ slug })), ...publishedSlugs.map((slug) => ({ slug }))];
 }
 
 export async function generateMetadata({
@@ -22,7 +24,7 @@ export async function generateMetadata({
 }: {
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
-  const { slug } = await params;
+  const { slug } = await params; const mapped = serviceBriefs[slug]; if (mapped) return {title:mapped.title, description:mapped.deliverable, alternates:{canonical:`https://invoicingspecialists.com/services/${slug}`}, openGraph:{title:mapped.title, description:mapped.deliverable, images:[{url:`https://invoicingspecialists.com${mapped.photo}`,alt:mapped.alt}]}};
   const service = serviceBySlug(slug);
   return service
     ? {
@@ -45,7 +47,7 @@ export default async function ServicePage({
 }: {
   params: Promise<{ slug: string }>;
 }) {
-  const { slug } = await params;
+  const { slug } = await params; const brief = serviceBriefs[slug]; if (brief && !brief.existing) return <main tabIndex={-1}><NewPublishedService service={brief} /></main>;
   const service = serviceBySlug(slug);
   if (!service) notFound();
   const info = serviceDetails[slug];
@@ -82,8 +84,8 @@ export default async function ServicePage({
         </div>
         <div className="service-hero-image">
           <Image
-            src={info.image}
-            alt={info.alt}
+            src={brief?.photo ?? info.image}
+            alt={brief?.alt ?? info.alt}
             fill
             preload
             sizes="(max-width: 900px) 100vw, min(48vw, 820px)"
@@ -248,6 +250,8 @@ export default async function ServicePage({
           </Link>
         </div>
       </section>
-    </main>
+
+      <MappedServiceBrief slug={slug} />
+</main>
   );
 }

@@ -1,3 +1,4 @@
+import { PublishedServiceDirectory } from "./published-service-catalog";
 
 import { ServiceCatalog } from '@/components/ServiceCatalog';
 import type { Metadata } from "next";
@@ -198,6 +199,8 @@ export default function ServicesPage() {
           />
         </figure>
       </section>
-    </main>
+
+      <PublishedServiceDirectory />
+</main>
   );
 }
