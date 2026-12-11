@@ -1,3 +1,5 @@
+
+import UnifiedServicesDirectory from './UnifiedServicesDirectory';
 import { PublishedServiceDirectory } from "./published-service-catalog";
 
 import { ServiceCatalog } from '@/components/ServiceCatalog';
@@ -107,7 +109,7 @@ export default function ServicesPage() {
           </figcaption>
       </figure>
     </header>
-    <ServiceCatalog directory notes={Object.fromEntries(Object.entries(serviceContext).map(([slug, v]) => [slug, v.bestFor + " " + v.boundary]))} />
+    <UnifiedServicesDirectory/>
 
 
 
@@ -200,7 +202,7 @@ export default function ServicesPage() {
         </figure>
       </section>
 
-      <PublishedServiceDirectory />
+      <></>
 </main>
   );
 }
