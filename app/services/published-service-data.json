@@ -327,9 +327,13 @@
     "title": "Invoice Payment Tracking and Reporting Services",
     "group": "collections",
     "existing": false,
-    "example": "A single transfer covers several invoices. The desk captures the evidence and asks accounting to confirm allocation.",
+    "example": "A single transfer covers several invoices. The desk captures the evidence and asks accounting to confirm allocation. A customer promises Friday payment and later sends a remittance for part of the invoice. Update the contact record and attach the source, make the remaining amount visible, and request confirmation from finance before marking the invoice paid.",
     "intro": "This workflow starts with the source balance, written communications and approved follow-up policy. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Track payment evidence separately from the expected date",
+        "description": "Use the issued invoice register, approved aging detail, remittance sources, and the finance-defined status list. Agree how the tracker handles partial payments, promises, and unmatched deposits."
+      },
       {
         "title": "Payment Status Monitoring Process",
         "description": "Confirm the source balance, written communications and approved follow-up policy before starting. Record gaps in the worklist with a named reviewer."
@@ -356,6 +360,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source balance, written communications and approved follow-up policy. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What does the tracker show?",
+        "answer": "Invoice, amount, due date, last contact, expected payment if known, received evidence, open balance, and the person who owns the next follow-up."
       }
     ]
   },
@@ -687,9 +695,13 @@
     "title": "Customer Account Reconciliation for AR",
     "group": "collections",
     "existing": false,
-    "example": "An invoice credit appears in the portal but not the ledger. The desk records the difference for accounting to reconcile.",
+    "example": "An invoice credit appears in the portal but not the ledger. The desk records the difference for accounting to reconcile. A customer statement balance differs from internal aging after a combined payment. Match the remittance to listed invoices, flag the amount with missing instructions, and prepare a dated reconciliation showing both balances. Finance reviews the proposed allocation before posting an adjustment.",
     "intro": "This workflow starts with the source balance, written communications and approved follow-up policy. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Make open balance differences traceable",
+        "description": "Start with the approved aging export, invoice and credit records, payment references, and the finance team's accounting period. Agree on a shared status for unapplied cash, disputes, and missing documents."
+      },
       {
         "title": "Customer Account Reconciliation",
         "description": "Confirm the source balance, written communications and approved follow-up policy before starting. Record gaps in the worklist with a named reviewer."
@@ -716,6 +728,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source balance, written communications and approved follow-up policy. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "How should unresolved amounts appear?",
+        "answer": "Show the customer and source references, outstanding difference, likely reason, and next reviewer in a dated exception list."
       }
     ]
   },
@@ -759,9 +775,13 @@
     "title": "Customer Communication Management for AR",
     "group": "collections",
     "existing": false,
-    "example": "A customer requests different terms during a reminder call. The assistant records the proposal and routes it to finance.",
+    "example": "A customer requests different terms during a reminder call. The assistant records the proposal and routes it to finance. A customer replies to a reminder with proof of payment. Pause the standard sequence, link the payment evidence to the invoice, and route it to receivables for matching. Resume the agreed follow-up only after the owner confirms the remaining balance or closes the item.",
     "intro": "This workflow starts with the source balance, written communications and approved follow-up policy. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Confirm the account position before outreach",
+        "description": "Provide the approved reminder schedule, outstanding invoice records, contact channels, and the process for disputed amounts. Identify which communications the coordinator can send and when finance takes over."
+      },
       {
         "title": "Customer Communication Management",
         "description": "Confirm the source balance, written communications and approved follow-up policy before starting. Record gaps in the worklist with a named reviewer."
@@ -788,6 +808,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source balance, written communications and approved follow-up policy. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What should the contact log record?",
+        "answer": "The invoice and account ID, date and channel, response status, next action, and any dispute or payment evidence sent for review."
       }
     ]
   },
