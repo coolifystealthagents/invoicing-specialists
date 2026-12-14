@@ -4,7 +4,34 @@
     "setup": "Start with billing calendars, contract cadence, and delivery confirmations. Match each scheduled billing event to its source and mark items with unresolved timing.",
     "review": "The review packet contains a billing calendar and pending-trigger queue. Each planned draft has a dated trigger and assigned reviewer.",
     "question": "When should an open item go back for review?",
-    "answer": "For a billing trigger missing required acceptance, keep the item open. Send the original records and the decision needed to the assigned finance reviewer, then record the resolution in the handoff."
+    "answer": "For a billing trigger missing required acceptance, keep the item open. Send the original records and the decision needed to the assigned finance reviewer, then record the resolution in the handoff.",
+    "detail": {
+      "steps": [
+        {
+          "title": "Distinguish scheduled dates from earned billing triggers",
+          "description": "Build the billing plan from the approved contract, invoice cadence, delivery records, and customer billing instructions. Give each scheduled item a service period, billing trigger, planned draft date, and responsible reviewer. If a milestone depends on customer acceptance, record what evidence will clear the draft for review."
+        },
+        {
+          "title": "Run a pre-send check against the current schedule",
+          "description": "Compare planned invoices with drafts already prepared, credits or amendments awaiting approval, and changes to the original schedule. Keep ready invoices separate from held items. For each hold, record the missing source, affected period, and owner who can confirm whether billing should proceed."
+        },
+        {
+          "title": "Reconcile issued invoices back to the plan",
+          "description": "After authorized distribution, tie the issued invoice number and date to the scheduled item. Keep the previous scheduled date in the history if the actual issue date changes. At period close, give finance a list of completed, deferred, and still-open items rather than treating every scheduled entry as issued."
+        }
+      ],
+      "example": "A recurring invoice is scheduled for the first business day, but a contracted milestone line depends on an acceptance record the operations team has not supplied. The billing coordinator marks the milestone as held, attaches the source contract and scheduled draft, and asks finance whether the approved recurring lines may proceed independently. The final register shows which lines were issued and which remain open.",
+      "questions": [
+        {
+          "question": "What should finance see when a scheduled invoice is on hold?",
+          "answer": "The scheduled date, billing period, linked contract or order, missing approval or source, and current review owner. A hold stays visible until finance confirms its next step."
+        },
+        {
+          "question": "Can a recurring schedule change automatically when terms change?",
+          "answer": "The schedule is revised after finance confirms the new terms and effective period. Until then, the draft change is recorded separately from the active schedule."
+        }
+      ]
+    }
   },
   "supporting-documentation": {
     "heading": "Index support to the invoice lines it explains",
