@@ -1,0 +1,16 @@
+{
+  "billing-schedule-support": {
+    "heading": "Use approved timing to stage billing work",
+    "setup": "Start with billing calendars, contract cadence, and delivery confirmations. Match each scheduled billing event to its source and mark items with unresolved timing.",
+    "review": "The review packet contains a billing calendar and pending-trigger queue. Each planned draft has a dated trigger and assigned reviewer.",
+    "question": "When should an open item go back for review?",
+    "answer": "For a billing trigger missing required acceptance, keep the item open. Send the original records and the decision needed to the assigned finance reviewer, then record the resolution in the handoff."
+  },
+  "supporting-documentation": {
+    "heading": "Index support to the invoice lines it explains",
+    "setup": "Start with approved supporting files, invoice references, and the review checklist. Attach recorded evidence to the relevant invoice item before releasing the approval pack.",
+    "review": "The review packet contains a source inventory and missing-document register. A reviewer can check each draft charge against its supporting material.",
+    "question": "When should an open item go back for review?",
+    "answer": "For a line with an absent purchase or acceptance reference, keep the item open. Send the original records and the decision needed to the billing approver, then record the resolution in the handoff."
+  }
+}

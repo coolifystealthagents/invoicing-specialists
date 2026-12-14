@@ -17,12 +17,16 @@
       {
         "title": "Sent-invoice record visible to the client",
         "description": "Prepare the completed handoff and any unresolved items together. A versioned invoice draft and send schedule with approval status."
+      },
+      {
+        "title": "Tie draft lines to the authorized billing source",
+        "description": "Start with the contract, purchase reference, completed work evidence, and template. Check quantity, rate, and period before placing a draft into the review queue."
       }
     ],
     "deliverable": "A versioned invoice draft and send schedule with approval status.",
     "photo": "/service-catalog/invoice-draft-preparation.jpg",
     "alt": "A quiet moment immediately after the task",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a draft invoice and supporting line-level reference list. Every draft line can be checked against an approved source.",
     "start": "Bring the signed order or approved charge, invoice reference and authorized billing contact. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -32,6 +36,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the signed order or approved charge, invoice reference and authorized billing contact. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a missing completion sign-off or inconsistent rate, keep the item open. Send the original records and the decision needed to the internal billing reviewer, then record the resolution in the handoff."
       }
     ]
   },
@@ -53,12 +61,16 @@
       {
         "title": "Access, Handoff and Change Logging",
         "description": "Prepare the completed handoff and any unresolved items together. A customer billing record with verified contact, terms and change history."
+      },
+      {
+        "title": "Keep account records current without losing history",
+        "description": "Start with the verified account master, approved address changes, and invoice history. Compare the requested change with the current record and preserve the earlier value for review."
       }
     ],
     "deliverable": "A customer billing record with verified contact, terms and change history.",
     "photo": "/service-catalog/customer-billing-records.jpg",
     "alt": "Preparing an item for handoff",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a versioned account change log and unresolved exceptions. The reviewer can trace the active billing field to an authorized source.",
     "start": "Bring the signed order or approved charge, invoice reference and authorized billing contact. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -68,6 +80,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the signed order or approved charge, invoice reference and authorized billing contact. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a conflicting payer name or tax registration reference, keep the item open. Send the original records and the decision needed to the billing data owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -89,12 +105,16 @@
       {
         "title": "Exception Flagging and Follow-Up Notes",
         "description": "Prepare the completed handoff and any unresolved items together. A billing status summary with aging buckets and named next actions."
+      },
+      {
+        "title": "Show the status of an invoice in one place",
+        "description": "Start with the invoice register, approved status list, and distribution or payment evidence. Validate that each status reflects the latest documented event before publishing the report."
       }
     ],
     "deliverable": "A billing status summary with aging buckets and named next actions.",
     "photo": "/service-catalog/billing-status-reporting.jpg",
     "alt": "Sorting completed and outstanding work",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a concise status report with pending actions and dated receipts. The report reflects the current state and makes exceptions easy to locate.",
     "start": "Bring the authoritative source, reporting cutoff and validated definitions. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -104,6 +124,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative source, reporting cutoff and validated definitions. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an invoice marked sent without delivery evidence, keep the item open. Send the original records and the decision needed to the billing desk owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -125,12 +149,16 @@
       {
         "title": "Billing Status Reporting",
         "description": "Prepare the completed handoff and any unresolved items together. A quality audit register with line-level checks and owner dispositions."
+      },
+      {
+        "title": "Check the version the recipient will see",
+        "description": "Start with the draft invoice, issued contract terms, and approved recipient details. Compare dates, amounts, fields, and references against the approval checklist."
       }
     ],
     "deliverable": "A quality audit register with line-level checks and owner dispositions.",
     "photo": "/service-catalog/invoice-quality-review.jpg",
     "alt": "An anonymous workstation between appointments",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a completed review checklist with pending corrections. The final invoice can be traced to the reviewed version and checklist.",
     "start": "Bring the original invoice or document, discrepancy evidence and review deadline. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -140,6 +168,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original invoice or document, discrepancy evidence and review deadline. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a duplicate invoice number or totals that do not tie to lines, keep the item open. Send the original records and the decision needed to the invoice approver, then record the resolution in the handoff."
       }
     ]
   },
@@ -161,12 +193,16 @@
       {
         "title": "Retention Schedule and Archive Quality Checks",
         "description": "Prepare the completed handoff and any unresolved items together. An archive index with retrieval tags, retention status and permission notes."
+      },
+      {
+        "title": "Archive the document under its billing event",
+        "description": "Start with the approved document inventory, retention rules, and invoice identifiers. File issued invoices and approval receipts by organization and accounting period."
       }
     ],
     "deliverable": "An archive index with retrieval tags, retention status and permission notes.",
     "photo": "/service-catalog/specialist-billing-document-archival-service.jpg",
     "alt": "A field note or paper worklist being updated",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains an indexed archive log and unresolved version queue. An approved invoice packet remains retrievable by customer, period, and issue date.",
     "start": "Bring the signed order or approved charge, invoice reference and authorized billing contact. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -176,6 +212,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the signed order or approved charge, invoice reference and authorized billing contact. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a duplicate copy that cannot be verified as the final version, keep the item open. Send the original records and the decision needed to the authorized records custodian, then record the resolution in the handoff."
       }
     ]
   },
@@ -197,12 +237,16 @@
       {
         "title": "Close-period billing status reconciliation and reporting",
         "description": "Prepare the completed handoff and any unresolved items together. A month-end billing workpaper index with close exceptions and supporting evidence."
+      },
+      {
+        "title": "Use a close calendar to surface outstanding work",
+        "description": "Start with the closing schedule, unissued drafts, adjustments, and control totals. Separate current period items from later work and document the reason for holds."
       }
     ],
     "deliverable": "A month-end billing workpaper index with close exceptions and supporting evidence.",
     "photo": "/service-catalog/billing-month-end-close-support-services.jpg",
     "alt": "Looking up a reference before making a decision",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains an open items register and approved close packet. The owner can identify which transactions were accepted in the period.",
     "start": "Bring the authoritative source, reporting cutoff and validated definitions. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -212,6 +256,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative source, reporting cutoff and validated definitions. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an unapproved adjustment near the close cutoff, keep the item open. Send the original records and the decision needed to the finance close owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -233,12 +281,16 @@
       {
         "title": "Approval Audit Trail & Reporting",
         "description": "Prepare the completed handoff and any unresolved items together. An approval queue with invoice versions, threshold flags and decision owners."
+      },
+      {
+        "title": "Track what changed after invoice approval",
+        "description": "Start with the approval roster, draft revisions, and evidence checklist. Compare a changed draft to the signed-off version and flag the changed fields for the correct reviewer."
       }
     ],
     "deliverable": "An approval queue with invoice versions, threshold flags and decision owners.",
     "photo": "/service-catalog/invoice-approval-workflow-management.jpg",
     "alt": "An informal walk-through in the working space",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains an approval trail and revised draft queue. The version released is the version approved for distribution.",
     "start": "Bring the original invoice or document, discrepancy evidence and review deadline. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -248,6 +300,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original invoice or document, discrepancy evidence and review deadline. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a price, amount, or contractual term modified after approval, keep the item open. Send the original records and the decision needed to the finance approver, then record the resolution in the handoff."
       }
     ]
   },
@@ -269,12 +325,16 @@
       {
         "title": "Corrected invoice preparation and documentation of root causes",
         "description": "Prepare the completed handoff and any unresolved items together. An exception log with invoice evidence, customer context and disposition."
+      },
+      {
+        "title": "Categorize a block before moving it forward",
+        "description": "Start with the worklist, exception taxonomy, and assigned review owners. Record the exact missing source or conflict and assign a dated next action."
       }
     ],
     "deliverable": "An exception log with invoice evidence, customer context and disposition.",
     "photo": "/service-catalog/billing-exception-handling-services.jpg",
     "alt": "A brief question between two colleagues",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains an exception register with source and due dates. A reviewer can tell why each invoice is open and which action resolves it.",
     "start": "Bring the original invoice or document, discrepancy evidence and review deadline. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -284,6 +344,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original invoice or document, discrepancy evidence and review deadline. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an exception with no owner or one that affects multiple invoices, keep the item open. Send the original records and the decision needed to the billing operations lead, then record the resolution in the handoff."
       }
     ]
   },
@@ -305,12 +369,16 @@
       {
         "title": "Invoice audit and exception handling for delayed or disputed billing",
         "description": "Prepare the completed handoff and any unresolved items together. A backlog register with priority, record completeness and resolution status."
+      },
+      {
+        "title": "Separate ready invoices from blocked work",
+        "description": "Start with the backlog export, billing calendar, and source checklist. Sort work by aging and required evidence before moving each ready item to the approval queue."
       }
     ],
     "deliverable": "A backlog register with priority, record completeness and resolution status.",
     "photo": "/service-catalog/billing-backlog-clearance-services.jpg",
     "alt": "The person responsible taking a call",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a queue clearance report with reasons for remaining items. The report distinguishes finished drafts from items awaiting a business decision.",
     "start": "Bring the signed order or approved charge, invoice reference and authorized billing contact. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -320,6 +388,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the signed order or approved charge, invoice reference and authorized billing contact. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a recurring blockage or an invoice missing a signed source, keep the item open. Send the original records and the decision needed to the billing lead, then record the resolution in the handoff."
       }
     ]
   },
@@ -385,12 +457,16 @@
       {
         "title": "Follow-up communication standards",
         "description": "Prepare the completed handoff and any unresolved items together. A dispute intake ticket with supporting documents, deadlines and assigned reviewer."
+      },
+      {
+        "title": "Reconstruct the dispute before asking for a decision",
+        "description": "Start with the issued invoice, customer correspondence, and original source records. Separate the questioned line from undisputed charges and restate the recorded issue."
       }
     ],
     "deliverable": "A dispute intake ticket with supporting documents, deadlines and assigned reviewer.",
     "photo": "/service-catalog/billing-dispute-support.jpg",
     "alt": "A colleague explaining one small detail",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a dispute packet and owner log. The approver can trace the disputed amount and determine which evidence is missing.",
     "start": "Bring the original invoice or document, discrepancy evidence and review deadline. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -400,6 +476,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original invoice or document, discrepancy evidence and review deadline. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a customer request to change price or issue a credit, keep the item open. Send the original records and the decision needed to the finance approver, then record the resolution in the handoff."
       }
     ]
   },
@@ -421,12 +501,16 @@
       {
         "title": "Exception logging with corrective follow-up tracking",
         "description": "Prepare the completed handoff and any unresolved items together. An invoice audit workpaper with agreed checks and unresolved findings."
+      },
+      {
+        "title": "Review invoice evidence against current guidelines",
+        "description": "Start with the current guidelines, selected invoice sample, and allowed evidence records. Trace each exception to a documented rule or missing source."
       }
     ],
     "deliverable": "An invoice audit workpaper with agreed checks and unresolved findings.",
     "photo": "/service-catalog/invoice-compliance-audit-services.jpg",
     "alt": "Finishing the last open item before leaving",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a sampled audit register and supporting references. Findings cite the version of the rule and the affected document.",
     "start": "Bring the original invoice or document, discrepancy evidence and review deadline. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -436,6 +520,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original invoice or document, discrepancy evidence and review deadline. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an invoice field governed by conflicting client instructions, keep the item open. Send the original records and the decision needed to the billing compliance reviewer, then record the resolution in the handoff."
       }
     ]
   },
@@ -457,12 +545,16 @@
       {
         "title": "Escalation and handoff protocol",
         "description": "Prepare the completed handoff and any unresolved items together. A client inquiry log with approved replies and context for escalations."
+      },
+      {
+        "title": "Identify the invoice and line behind an inquiry",
+        "description": "Start with the customer message, invoice history, and permitted contact sources. Confirm the account and record the most recent explanation of the amount."
       }
     ],
     "deliverable": "A client inquiry log with approved replies and context for escalations.",
     "photo": "/service-catalog/billing-inquiry-support.jpg",
     "alt": "A check before sending something out",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a case record with source references and dated next actions. A reviewer can see which inquiry was answered and which is still open.",
     "start": "Bring the signed order or approved charge, invoice reference and authorized billing contact. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -472,6 +564,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the signed order or approved charge, invoice reference and authorized billing contact. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a question that needs an account change or price approval, keep the item open. Send the original records and the decision needed to the billing manager, then record the resolution in the handoff."
       }
     ]
   },
@@ -493,12 +589,16 @@
       {
         "title": "Variance Review and Follow-Up Actions",
         "description": "Prepare the completed handoff and any unresolved items together. A monthly billing metrics pack with definitions and unresolved discrepancies."
+      },
+      {
+        "title": "Show how each billing measure was calculated",
+        "description": "Start with a defined reporting window, source exports, and approved metric definitions. Reconcile the count of issued invoices and open exceptions against the source registers."
       }
     ],
     "deliverable": "A monthly billing metrics pack with definitions and unresolved discrepancies.",
     "photo": "/service-catalog/outsourced-billing-kpi-tracking-and-reporting-desk.jpg",
     "alt": "Preparing the next day’s materials",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a billing report and calculation notes. A reviewer can reproduce totals using the recorded filters and dates.",
     "start": "Bring the authoritative source, reporting cutoff and validated definitions. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -508,6 +608,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative source, reporting cutoff and validated definitions. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a change in population or a missing reporting period, keep the item open. Send the original records and the decision needed to the reporting owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -529,12 +633,16 @@
       {
         "title": "Financial record reliability",
         "description": "Prepare the completed handoff and any unresolved items together. A cash allocation worklist with approved matches and unapplied balances."
+      },
+      {
+        "title": "Keep unapplied cash separate during matching",
+        "description": "Start with deposits, remittance notes, and open balances by customer. Match references and amount across the payment and invoice records before proposing application."
       }
     ],
     "deliverable": "A cash allocation worklist with approved matches and unapplied balances.",
     "photo": "/service-catalog/cash-receipts-application.jpg",
     "alt": "Checking a discrepancy against a second source",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a linked application register and unresolved cash list. Each applied amount can be traced to a deposit and invoice.",
     "start": "Bring the source balance, written communications and approved follow-up policy. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -544,6 +652,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source balance, written communications and approved follow-up policy. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a payment with ambiguous customer or invoice details, keep the item open. Send the original records and the decision needed to the authorized cash application reviewer, then record the resolution in the handoff."
       }
     ]
   },
@@ -565,12 +677,16 @@
       {
         "title": "Owner flags for balances needing a call",
         "description": "Prepare the completed handoff and any unresolved items together. An overdue account contact queue with dispute and promise-to-pay flags."
+      },
+      {
+        "title": "Document published balances and reply commitments",
+        "description": "Start with approved aging export, customer contact records, and current credits. Link every reminder to the invoice and pause work where payment evidence needs review."
       }
     ],
     "deliverable": "An overdue account contact queue with dispute and promise-to-pay flags.",
     "photo": "/service-catalog/accounts-receivable-follow-up.jpg",
     "alt": "Following up on one missing piece",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a dated AR activity log and unapplied evidence queue. Staff can distinguish current aging, promised payment, and verified receipt.",
     "start": "Bring the source balance, written communications and approved follow-up policy. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -580,6 +696,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source balance, written communications and approved follow-up policy. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a promised payment that differs from the remittance, keep the item open. Send the original records and the decision needed to the authorized AR reviewer, then record the resolution in the handoff."
       }
     ]
   },
@@ -601,12 +721,16 @@
       {
         "title": "Organized handoff packet for the bookkeeper",
         "description": "Prepare the completed handoff and any unresolved items together. An indexed receipt packet with linkage to invoices and expense records."
+      },
+      {
+        "title": "Match receipt evidence to the request",
+        "description": "Start with transaction references, accepted document formats, and approved filing instructions. Identify the correct period and vendor before filing and linking the evidence."
       }
     ],
     "deliverable": "An indexed receipt packet with linkage to invoices and expense records.",
     "photo": "/service-catalog/receipt-collection.jpg",
     "alt": "Someone retrieving an item from its normal storage",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a receipt log with unmatched and outstanding items. The reviewer can tie each collected record to a transaction reference.",
     "start": "Bring the signed order or approved charge, invoice reference and authorized billing contact. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -616,6 +740,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the signed order or approved charge, invoice reference and authorized billing contact. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a receipt for a different transaction or a duplicate file, keep the item open. Send the original records and the decision needed to the accounting owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -637,12 +765,16 @@
       {
         "title": "Payment status tracking",
         "description": "Prepare the completed handoff and any unresolved items together. A contact and referral tracker with documented previous attempts and approvals."
+      },
+      {
+        "title": "Verify the actual open balance before outreach",
+        "description": "Start with the aging report, recent payments, and approved communication schedule. Check partial receipts and disputes before selecting an approved follow-up."
       }
     ],
     "deliverable": "A contact and referral tracker with documented previous attempts and approvals.",
     "photo": "/service-catalog/outstanding-accounts-follow-up.jpg",
     "alt": "A detail of the actual tools in use",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a follow-up list with financial status and next owner. Each outreach item reflects the current undisputed balance.",
     "start": "Bring the source balance, written communications and approved follow-up policy. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -652,6 +784,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source balance, written communications and approved follow-up policy. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a customer pointing to a payment that has not posted, keep the item open. Send the original records and the decision needed to the receivables owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -673,12 +809,16 @@
       {
         "title": "Escalation Tracking & Reporting",
         "description": "Prepare the completed handoff and any unresolved items together. A payment-delay analysis register linked to process evidence and corrective owners."
+      },
+      {
+        "title": "Find which billing stage repeatedly creates delays",
+        "description": "Start with aging extracts, reminders, invoice records, and dispute classifications. Compare recurring open reasons by customer, billing path, and period."
       }
     ],
     "deliverable": "A payment-delay analysis register linked to process evidence and corrective owners.",
     "photo": "/service-catalog/ar-root-cause-analysis.jpg",
     "alt": "A practical bottleneck being resolved",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains an evidence-backed delay analysis and priority list. The owner can distinguish confirmed drivers from other items to investigate.",
     "start": "Bring the authoritative source, reporting cutoff and validated definitions. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -688,6 +828,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative source, reporting cutoff and validated definitions. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a spike that may reflect sampling or a changed status definition, keep the item open. Send the original records and the decision needed to the receivables process owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -753,12 +897,16 @@
       {
         "title": "Corrected Invoice Preparation and Closure Reporting",
         "description": "Prepare the completed handoff and any unresolved items together. A remote dispute worklist containing line changes, correspondence and approvals."
+      },
+      {
+        "title": "Document the requested correction and its evidence",
+        "description": "Start with the issued invoice, purchase reference, prior responses, and dispute policy. Write a concise dispute summary and attach both the original charge and supporting documentation."
       }
     ],
     "deliverable": "A remote dispute worklist containing line changes, correspondence and approvals.",
     "photo": "/service-catalog/remote-invoice-dispute-resolution.jpg",
     "alt": "Sorting completed and outstanding work",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a disputed line register with status and resolution history. The reviewer can determine which source supports the customer's position.",
     "start": "Bring the original invoice or document, discrepancy evidence and review deadline. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -768,6 +916,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original invoice or document, discrepancy evidence and review deadline. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a contested contract term or credit request, keep the item open. Send the original records and the decision needed to the authorized finance decision-maker, then record the resolution in the handoff."
       }
     ]
   },
@@ -833,12 +985,16 @@
       {
         "title": "Human review and quality checkpoints before invoices are issued",
         "description": "Prepare the completed handoff and any unresolved items together. An invoice lifecycle register from draft to review, release and evidence capture."
+      },
+      {
+        "title": "Track each invoice from source to export",
+        "description": "Start with the intake register, current approval flow, and issued-invoice archive. Bind draft, approval, issue, and exception events to one invoice identifier."
       }
     ],
     "deliverable": "An invoice lifecycle register from draft to review, release and evidence capture.",
     "photo": "/service-catalog/outsourced-invoice-lifecycle-management-desk.jpg",
     "alt": "An informal walk-through in the working space",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a lifecycle register with status, owner, and linked documents. The receiving team can trace each invoice stage without combining different revisions.",
     "start": "Bring the signed order or approved charge, invoice reference and authorized billing contact. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -848,6 +1004,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the signed order or approved charge, invoice reference and authorized billing contact. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a revision that replaces a previously approved draft, keep the item open. Send the original records and the decision needed to the designated invoice owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -869,12 +1029,16 @@
       {
         "title": "Record maintenance and tax compliance",
         "description": "Prepare the completed handoff and any unresolved items together. A payroll source packet and reconciliation for approved time and adjustments."
+      },
+      {
+        "title": "Compare the preview with the approved records",
+        "description": "Start with approved time cards, roster changes, and the active schedule. Validate the pay period and source approvals before preparing the payroll preview."
       }
     ],
     "deliverable": "A payroll source packet and reconciliation for approved time and adjustments.",
     "photo": "/service-catalog/outsourced-payroll-processing.jpg",
     "alt": "Receiving the first work item of a shift",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a payroll input register and pending exception list. All staged values tie to approved sources or are explicitly held.",
     "start": "Bring the approved source records, restricted access and qualified reviewer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -884,6 +1048,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved source records, restricted access and qualified reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an unsigned time or deduction adjustment, keep the item open. Send the original records and the decision needed to the authorized payroll owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -905,12 +1073,16 @@
       {
         "title": "Alignment with US business hours coverage",
         "description": "Prepare the completed handoff and any unresolved items together. A claims billing worklist with payer status, approved inputs and escalation notes."
+      },
+      {
+        "title": "Prepare a review queue without exposing patient data",
+        "description": "Start with approved billing worklists, authorized payer notices, and escalation instructions. Log the allowed reference and deadline in the approved system before routing a billing exception."
       }
     ],
     "deliverable": "A claims billing worklist with payer status, approved inputs and escalation notes.",
     "photo": "/service-catalog/dedicated-remote-medical-billing-specialist.jpg",
     "alt": "A detail of the actual tools in use",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a restricted issue register with source pointers and review status. The authorized reviewer can reproduce the issue without copying patient information to another system.",
     "start": "Bring the approved source records, restricted access and qualified reviewer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -920,6 +1092,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved source records, restricted access and qualified reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a rejected item that needs coding or payer determination, keep the item open. Send the original records and the decision needed to the authorized billing specialist or clinical coding owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -941,12 +1117,16 @@
       {
         "title": "Customer communication templates",
         "description": "Prepare the completed handoff and any unresolved items together. A subscription change log with cutoff, plan history and approval status."
+      },
+      {
+        "title": "Trace changes to the correct subscription period",
+        "description": "Start with plan records, billing cadence, and approved changes or cancellation requests. Check effective date and billing period before staging the next billing event."
       }
     ],
     "deliverable": "A subscription change log with cutoff, plan history and approval status.",
     "photo": "/service-catalog/subscription-billing-support.jpg",
     "alt": "Finishing the last open item before leaving",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a recurring billing register with transition exceptions. No subscription change applies outside its approved effective period.",
     "start": "Bring the signed order or approved charge, invoice reference and authorized billing contact. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -956,6 +1136,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the signed order or approved charge, invoice reference and authorized billing contact. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an upgrade or cancellation crossing the invoice cutoff, keep the item open. Send the original records and the decision needed to the subscription billing owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -977,12 +1161,16 @@
       {
         "title": "Onboarding Timeline",
         "description": "Prepare the completed handoff and any unresolved items together. A TMS billing pack tying shipment, rate approval and delivery evidence to the invoice."
+      },
+      {
+        "title": "Tie freight fees to a documented shipment",
+        "description": "Start with shipment ID, bill of lading, authorized rate, and supporting delivery record. Compare route and service charges before preparing the statement for review."
       }
     ],
     "deliverable": "A TMS billing pack tying shipment, rate approval and delivery evidence to the invoice.",
     "photo": "/service-catalog/freight-billing-outsourcing.jpg",
     "alt": "A quiet moment immediately after the task",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a rated invoice draft with shipment references. Every submitted fee traces to an authorized rate or reviewed exception.",
     "start": "Bring the signed order or approved charge, invoice reference and authorized billing contact. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -992,6 +1180,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the signed order or approved charge, invoice reference and authorized billing contact. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an accessorial charge without approved supporting evidence, keep the item open. Send the original records and the decision needed to the transportation billing owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -1013,12 +1205,16 @@
       {
         "title": "Resolution Timelines and Status Updates",
         "description": "Prepare the completed handoff and any unresolved items together. A billing escalation tracker with severity, owner and next-review deadline."
+      },
+      {
+        "title": "Give escalation owners a decision-ready packet",
+        "description": "Start with the invoice record, prior contacts, and escalation thresholds. Compile the source evidence and isolate the decision that needs a reviewer."
       }
     ],
     "deliverable": "A billing escalation tracker with severity, owner and next-review deadline.",
     "photo": "/service-catalog/outsourced-billing-escalation-management-desk.jpg",
     "alt": "Looking up a reference before making a decision",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains an escalated case register with due dates and evidence links. The next owner can see prior conversations and the specific decision requested.",
     "start": "Bring the original invoice or document, discrepancy evidence and review deadline. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1028,6 +1224,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original invoice or document, discrepancy evidence and review deadline. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a repeat dispute or unresolved customer commitment, keep the item open. Send the original records and the decision needed to the billing escalation owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -1049,12 +1249,16 @@
       {
         "title": "Error Correction Logs and Re-check Steps",
         "description": "Prepare the completed handoff and any unresolved items together. A pre-billing data validation report with field-level errors and accepted corrections."
+      },
+      {
+        "title": "Track billing field conflicts to a source",
+        "description": "Start with required invoice fields, format rules, and verified account extracts. Check IDs, dates, and amounts against the authoritative record and isolate mismatches."
       }
     ],
     "deliverable": "A pre-billing data validation report with field-level errors and accepted corrections.",
     "photo": "/service-catalog/specialist-billing-data-validation-service.jpg",
     "alt": "A brief question between two colleagues",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a validation report and targeted corrections list. Each flagged field points to both the disputed and authoritative record.",
     "start": "Bring the original invoice or document, discrepancy evidence and review deadline. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1064,6 +1268,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original invoice or document, discrepancy evidence and review deadline. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For two approved systems disagreeing on an account field, keep the item open. Send the original records and the decision needed to the billing data reviewer, then record the resolution in the handoff."
       }
     ]
   },
@@ -1085,12 +1293,16 @@
       {
         "title": "Customer Query Log Reporting",
         "description": "Prepare the completed handoff and any unresolved items together. A structured billing customer query queue and resolution evidence log."
+      },
+      {
+        "title": "Resolve routine questions from approved billing records",
+        "description": "Start with the current invoices, authorized account detail, and approved reply guidance. Check the referenced invoice and reply within the accepted authority or route the question."
       }
     ],
     "deliverable": "A structured billing customer query queue and resolution evidence log.",
     "photo": "/service-catalog/outsourced-billing-customer-query-handling-desk.jpg",
     "alt": "One person reviewing a routine correction",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a query log and source-linked response history. Every account response can be traced to its approved invoice or documented decision.",
     "start": "Bring the signed order or approved charge, invoice reference and authorized billing contact. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1100,6 +1312,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the signed order or approved charge, invoice reference and authorized billing contact. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a request for a refund, concession, or contractual change, keep the item open. Send the original records and the decision needed to the customer billing owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -1121,12 +1337,16 @@
       {
         "title": "Reconciliation status reporting and aged item follow-up lists",
         "description": "Prepare the completed handoff and any unresolved items together. A payment reconciliation workpaper by invoice, deposit and adjustment."
+      },
+      {
+        "title": "Tie deposits and remittances to invoice records",
+        "description": "Start with the bank or deposit export, remittance details, and open invoice register. Match amounts by payment reference and flag combined or partial payments."
       }
     ],
     "deliverable": "A payment reconciliation workpaper by invoice, deposit and adjustment.",
     "photo": "/service-catalog/specialist-invoice-payment-reconciliation-service.jpg",
     "alt": "Checking a discrepancy against a second source",
-    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff.",
+    "owner": "The controller or authorized billing owner approves postings, refunds, credits and collection actions. Clinical and coding decisions stay with qualified practice staff. The review packet contains a matching record and unapplied balance list. Matched items and unresolved deposits reconcile to the approved source totals.",
     "start": "Bring the source balance, written communications and approved follow-up policy. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1136,6 +1356,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source balance, written communications and approved follow-up policy. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a transfer that cannot be attributed to an invoice, keep the item open. Send the original records and the decision needed to the cash application reviewer, then record the resolution in the handoff."
       }
     ]
   }
