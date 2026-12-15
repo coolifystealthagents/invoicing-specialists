@@ -217,7 +217,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a duplicate copy that cannot be verified as the final version, keep the item open. Send the original records and the decision needed to the authorized records custodian, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For billing teams that need to retrieve issued invoices and approval evidence without searching several shared folders. Start with one document family whose period, account references, and access rules can be reviewed with the archive owner.",
+      "inputs": [
+        "Approved archive categories and filing instructions",
+        "Source invoice, approval, and retention reference fields"
+      ],
+      "quality": [
+        "Sample archived items against the approved account and billing period.",
+        "Keep retrieval permissions and unresolved duplicates visible to the records owner."
+      ],
+      "scenario": {
+        "title": "An older renewal invoice is requested during a customer review",
+        "description": "Locate the final invoice and the applicable approval record using the billing period and customer reference. If more than one version is found, show which was issued and which was a draft. Record the retrieval without distributing files beyond the approved recipients."
+      },
+      "related": [
+        "receipt-collection",
+        "billing-month-end-close-support-services"
+      ]
+    }
   },
   "billing-month-end-close-support-services": {
     "title": "Month-End Close Support for Recurring Billing Teams",
@@ -261,7 +280,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an unapproved adjustment near the close cutoff, keep the item open. Send the original records and the decision needed to the finance close owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For recurring billing teams assembling a close package from verified invoices and supporting entries. Start with one entity and cutoff date where the controller can confirm the accepted workpapers and the unresolved items that should carry forward.",
+      "inputs": [
+        "Close calendar and approved package checklist",
+        "Invoice register, ledger references, and close reviewer"
+      ],
+      "quality": [
+        "Check each included report for the same entity, date range, and approval status.",
+        "Keep pending adjustments distinct from material already accepted by the close owner."
+      ],
+      "scenario": {
+        "title": "An invoice correction arrives after the close package is drafted",
+        "description": "Identify the affected invoice and workpaper and collect the approval or open question. Ask the controller how to present the late change. Keep the earlier package version and mark which report needs refresh before the final review."
+      },
+      "related": [
+        "invoice-compliance-audit-services",
+        "specialist-invoice-payment-reconciliation-service"
+      ]
+    }
   },
   "invoice-approval-workflow-management": {
     "title": "Invoice Approval Workflow Management Support",
@@ -305,7 +343,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a price, amount, or contractual term modified after approval, keep the item open. Send the original records and the decision needed to the finance approver, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For teams that need to identify the right approver for each invoice version. Begin with one routing path and establish what triggers an additional approval, what evidence a reviewer expects, and when an invoice can leave the queue.",
+      "inputs": [
+        "Approval matrix, thresholds, and proxy rules",
+        "Current invoice drafts and supporting approvals"
+      ],
+      "quality": [
+        "Record which version each approval covers and check for changes after approval.",
+        "Keep invoices with an unclear authority or threshold flag out of the release queue."
+      ],
+      "scenario": {
+        "title": "An approved draft is amended to include a new service line",
+        "description": "Preserve the earlier decision and compare the updated total, scope, and source record. Route the new version using the approved authority rules. Mark it ready for the next step only after the authorized reviewer resolves the added line."
+      },
+      "related": [
+        "outsourced-invoice-lifecycle-management-desk",
+        "invoice-draft-preparation"
+      ]
+    }
   },
   "billing-exception-handling-services": {
     "title": "Billing Exception Handling and Invoice Discrepancy Resolution Support",
@@ -349,7 +406,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an exception with no owner or one that affects multiple invoices, keep the item open. Send the original records and the decision needed to the billing operations lead, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For teams that need one trackable place for invoice discrepancies and unresolved source records. Start with frequent exception types and name the person who can confirm whether a draft needs new evidence, a correction, or a customer update.",
+      "inputs": [
+        "Approved exception categories and invoice version history",
+        "Complaint, billing, and finance review contacts"
+      ],
+      "quality": [
+        "Trace the disputed or missing field to an invoice version and its source.",
+        "Give each unresolved item a review owner and next checkpoint instead of treating it as closed."
+      ],
+      "scenario": {
+        "title": "A recurring invoice includes a charge from a prior period",
+        "description": "Attach the approved billing schedule and the line's service dates to the exception. Ask the finance or billing owner to confirm the intended period. Save their disposition with the draft changes and retain the original invoice reference."
+      },
+      "related": [
+        "billing-dispute-support",
+        "outsourced-billing-escalation-management-desk"
+      ]
+    }
   },
   "billing-backlog-clearance-services": {
     "title": "Billing Backlog Clearance and Back-Office Billing Support",
@@ -393,7 +469,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a recurring blockage or an invoice missing a signed source, keep the item open. Send the original records and the decision needed to the billing lead, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For billing operations with accumulated drafts, missing approvals, or unfiled evidence. Start by sorting work by readiness, due dates, and owner dependencies before agreeing which items can move through the first review batch.",
+      "inputs": [
+        "Backlog export, invoice status definitions, and cutoff periods",
+        "Approved priorities and billing decision owners"
+      ],
+      "quality": [
+        "Separate ready-to-review invoices from records missing required evidence.",
+        "Check that duplicate drafts and already-released invoices are excluded from the clearance queue."
+      ],
+      "scenario": {
+        "title": "A backlog contains invoices from before and after a process change",
+        "description": "Record the period and billing rule associated with each group. Ask the billing lead how to handle older incomplete items and assign a review owner. Advance the ready records without marking incomplete ones resolved."
+      },
+      "related": [
+        "billing-exception-handling-services",
+        "invoice-approval-workflow-management"
+      ]
+    }
   },
   "invoice-payment-tracking-services": {
     "title": "Invoice Payment Tracking and Reporting Services",
@@ -437,7 +532,26 @@
         "question": "What does the tracker show?",
         "answer": "Invoice, amount, due date, last contact, expected payment if known, received evidence, open balance, and the person who owns the next follow-up."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For teams that need an up-to-date view of invoice payments across approved remittance, bank, and ledger records. Start with one invoice series and define which sources count as evidence of receipt or allocation.",
+      "inputs": [
+        "Invoice register, receipt references, and approved remittance sources",
+        "Payment status definitions and finance review owner"
+      ],
+      "quality": [
+        "Distinguish funds received from funds allocated to an individual invoice.",
+        "Keep partial and unidentified payments visible with the person who can resolve them."
+      ],
+      "scenario": {
+        "title": "One payment references two invoices, but the remittance covers only one",
+        "description": "Record the deposit total and available remittance details without deciding how to split the remainder. Link the possible invoices and ask the finance owner to confirm the allocation. Update the tracker when the approved evidence is available."
+      },
+      "related": [
+        "cash-receipts-application",
+        "specialist-invoice-payment-reconciliation-service"
+      ]
+    }
   },
   "billing-dispute-support": {
     "title": "Billing Dispute Intake & Escalation Support",
@@ -481,7 +595,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a customer request to change price or issue a credit, keep the item open. Send the original records and the decision needed to the finance approver, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For organizations that need a clear intake and review process when customers dispute invoices. Begin with a named owner, current response instructions, and a set of records staff can access to establish the disputed amount and timing.",
+      "inputs": [
+        "Current invoice and approved supporting documents",
+        "Dispute contact, escalation timing, and response rules"
+      ],
+      "quality": [
+        "Record the specific concern and date received alongside the invoice version.",
+        "Distinguish the customer's statement from findings accepted by the reviewer."
+      ],
+      "scenario": {
+        "title": "A customer challenges a delivery surcharge without naming the invoice line",
+        "description": "Link the correspondence to the likely invoice and preserve the approved delivery record. Ask the assigned reviewer to confirm the line in dispute and the information needed for a response. Give the case an explicit next update date."
+      },
+      "related": [
+        "remote-invoice-dispute-resolution",
+        "billing-exception-handling-services"
+      ]
+    }
   },
   "invoice-compliance-audit-services": {
     "title": "Invoice Quality and Audit Preparation Support",
@@ -525,7 +658,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an invoice field governed by conflicting client instructions, keep the item open. Send the original records and the decision needed to the billing compliance reviewer, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For finance teams organizing and checking invoice evidence for their own audit or internal review. Start with an agreed sample, date range, and reviewer-owned checklist. The finance or audit owner determines the standard and disposition of findings.",
+      "inputs": [
+        "Approved checklist, sample definition, and invoice evidence",
+        "Document access and assigned audit or finance reviewer"
+      ],
+      "quality": [
+        "Tie the sampled invoice to the exact source and approval version checked.",
+        "Separate missing evidence, procedural questions, and findings already answered by the owner."
+      ],
+      "scenario": {
+        "title": "A sample includes an invoice marked approved without a retained approval receipt",
+        "description": "Search the authorized workflow records and document which source was reviewed. If the receipt remains unavailable, place it in the findings register with the applicable checklist point and assign it to the authorized reviewer."
+      },
+      "related": [
+        "billing-month-end-close-support-services",
+        "specialist-billing-document-archival-service"
+      ]
+    }
   },
   "billing-inquiry-support": {
     "title": "Outsourced Billing Inquiry & Account Support",
@@ -569,7 +721,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a question that needs an account change or price approval, keep the item open. Send the original records and the decision needed to the billing manager, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For billing teams assigning routine account questions and tracking responses. Start with approved reply guidance and a named finance contact for questions involving a dispute, payment allocation, or nonstandard charge.",
+      "inputs": [
+        "Approved billing response guide and account lookup rules",
+        "Current invoice sources and escalation contacts"
+      ],
+      "quality": [
+        "Check the intended customer's account reference before preparing an answer.",
+        "Link escalated questions to current evidence and track the next reply owner."
+      ],
+      "scenario": {
+        "title": "A customer asks for the status of a payment and provides an outdated reference",
+        "description": "Check the available records under the approved account procedure and flag the uncertainty without sharing unrelated account details. Ask finance to confirm the payment reference and prepare the customer reply only when approved."
+      },
+      "related": [
+        "invoice-payment-tracking-services",
+        "outsourced-billing-customer-query-handling-desk"
+      ]
+    }
   },
   "outsourced-billing-kpi-tracking-and-reporting-desk": {
     "title": "Billing KPI Tracking and Monthly Performance Reporting Desk",
@@ -613,7 +784,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a change in population or a missing reporting period, keep the item open. Send the original records and the decision needed to the reporting owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For billing leads who need a consistent view of volume, timing, and exception status. Start with one reporting period and a manager who can confirm the meaning, source, and boundaries of each metric.",
+      "inputs": [
+        "Agreed metric definitions and reporting windows",
+        "Approved invoice exports and metric owners"
+      ],
+      "quality": [
+        "Reconcile reported totals to the source and explain what the comparison includes.",
+        "Flag changes to definitions or missing source periods before releasing the pack."
+      ],
+      "scenario": {
+        "title": "The same invoice appears in two reporting batches after correction",
+        "description": "Check the approved rule for corrected invoices and present the overlap to the billing lead. Retain the original and corrected record references. Record which version contributes to each metric after the reporting owner confirms the treatment."
+      },
+      "related": [
+        "ar-root-cause-analysis",
+        "billing-month-end-close-support-services"
+      ]
+    }
   },
   "cash-receipts-application": {
     "title": "Cash Receipts Recording & Allocation",
@@ -657,7 +847,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a payment with ambiguous customer or invoice details, keep the item open. Send the original records and the decision needed to the authorized cash application reviewer, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For accounts receivable teams preparing approved payment matches. Begin with one deposit batch and written criteria for standard matches, split payments, and receipts that must remain unapplied pending review.",
+      "inputs": [
+        "Deposit records, remittance, and approved matching criteria",
+        "Invoice balances and finance review authority"
+      ],
+      "quality": [
+        "Check the customer, currency, and amount against the approved invoice and receipt data.",
+        "Hold unresolved balances until the finance reviewer confirms the application."
+      ],
+      "scenario": {
+        "title": "A deposit combines several customer payments under one bank reference",
+        "description": "Separate the available remittances and map the clearly supported matches to invoice records. Give finance the outstanding difference and a list of records reviewed. Keep the unresolved amount visible with its deposit reference."
+      },
+      "related": [
+        "specialist-invoice-payment-reconciliation-service",
+        "customer-account-reconciliation"
+      ]
+    }
   },
   "accounts-receivable-follow-up": {
     "title": "Overdue Invoice Follow-Up & Billing Status Support",
@@ -701,7 +910,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a promised payment that differs from the remittance, keep the item open. Send the original records and the decision needed to the authorized AR reviewer, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For finance teams that need routine status follow-up under approved contact and dispute rules. Start with a reviewed set of invoices and identify the owner who can authorize exceptions, revised terms, or an escalation.",
+      "inputs": [
+        "Current aging report, invoice references, and approved language",
+        "Promise tracking and assignment rules"
+      ],
+      "quality": [
+        "Check current payment and dispute status before preparing a contact.",
+        "Record partial balances or promised follow-up dates in the same reviewed worklist."
+      ],
+      "scenario": {
+        "title": "A customer reports a recent payment after a reminder is queued",
+        "description": "Hold the next reminder under the approved procedure and record the supplied reference. Ask finance to verify it against payment records before updating the invoice status. Track the handoff separately from the customer-facing reply."
+      },
+      "related": [
+        "outstanding-accounts-follow-up",
+        "invoice-payment-tracking-services"
+      ]
+    }
   },
   "receipt-collection": {
     "title": "Receipt Collection & Supporting Documentation Management",
@@ -745,7 +973,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a receipt for a different transaction or a duplicate file, keep the item open. Send the original records and the decision needed to the accounting owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For billing or expense teams collecting and indexing supporting receipts. Begin with one class of records and agree which references, file versions, and approvals establish that a receipt belongs in a finished packet.",
+      "inputs": [
+        "Approved receipt sources and indexing rules",
+        "Expense or invoice identifiers and missing-evidence owner"
+      ],
+      "quality": [
+        "Match the receipt to the correct record using the agreed identifiers and period.",
+        "Flag duplicates or incomplete copies without marking the evidence ready."
+      ],
+      "scenario": {
+        "title": "A packed receipt image contains items for more than one expense record",
+        "description": "Preserve the original file and identify which items may relate to each entry. Ask the expense owner to confirm the links before finalizing the index. Mark any missing details in the packet instead of inferring them."
+      },
+      "related": [
+        "specialist-billing-document-archival-service",
+        "invoice-compliance-audit-services"
+      ]
+    }
   },
   "outstanding-accounts-follow-up": {
     "title": "Outstanding Account Follow-Up and Collections Referral",
@@ -789,7 +1036,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a customer pointing to a payment that has not posted, keep the item open. Send the original records and the decision needed to the receivables owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For finance teams preparing a history of contact and referrals for unpaid accounts. Begin with documented contact permissions and an authorized person who can approve moving a case from routine follow-up to a separate referral process.",
+      "inputs": [
+        "Current balances and contact history",
+        "Approved referral criteria and designated finance owner"
+      ],
+      "quality": [
+        "Confirm whether a case is disputed or already assigned before proposing another contact.",
+        "Attach the evidence and date of any approved referral to the history."
+      ],
+      "scenario": {
+        "title": "A long-open invoice has several prior contacts and one unresolved dispute",
+        "description": "Reconstruct the timeline and identify the dispute owner and response already promised. Present the current balance and review documents to finance. Leave the referral pending until the authorized owner records what should happen next."
+      },
+      "related": [
+        "accounts-receivable-follow-up",
+        "customer-collections-communication"
+      ]
+    }
   },
   "ar-root-cause-analysis": {
     "title": "Root Cause Analysis for Payment Delays",
@@ -833,7 +1099,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a spike that may reflect sampling or a changed status definition, keep the item open. Send the original records and the decision needed to the receivables process owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For finance managers investigating recurring delays rather than individual payment decisions. Start with a defined sample and agree which evidence can support an operational finding, such as late approval or repeated reference errors.",
+      "inputs": [
+        "Aging sample, invoice history, and dated supporting evidence",
+        "Process owners and agreed cause categories"
+      ],
+      "quality": [
+        "Distinguish observed processing delays from the team's hypotheses about their cause.",
+        "Record the evidence, reviewer, and proposed checkpoint for each corrective action."
+      ],
+      "scenario": {
+        "title": "Many delayed invoices are missing a customer purchase order reference",
+        "description": "Compare the affected invoices to the account instructions and check when the necessary reference was requested. Present the recurring pattern to the billing owner and document which intake check they choose to improve."
+      },
+      "related": [
+        "outsourced-billing-kpi-tracking-and-reporting-desk",
+        "billing-exception-handling-services"
+      ]
+    }
   },
   "customer-account-reconciliation": {
     "title": "Customer Account Reconciliation for AR",
@@ -877,7 +1162,26 @@
         "question": "How should unresolved amounts appear?",
         "answer": "Show the customer and source references, outstanding difference, likely reason, and next reviewer in a dated exception list."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For AR teams comparing customer statements against invoices, payments, and authorized credits. Begin with one as-of date and a finance reviewer who can resolve allocation differences or missing evidence.",
+      "inputs": [
+        "Approved customer statement and underlying ledger records",
+        "Payment references and review contact for adjustments"
+      ],
+      "quality": [
+        "Reconcile statements as of the same cutoff and label timing differences.",
+        "Record the evidence behind each confirmed match and retain unresolved credits for finance review."
+      ],
+      "scenario": {
+        "title": "A customer shows a credit not yet reflected in the ledger extract",
+        "description": "Attach the customer's reference and check whether an approved credit appears after the cutoff. Give finance a source comparison and mark the item unresolved until the owner confirms whether it is a timing difference or an approved ledger change."
+      },
+      "related": [
+        "specialist-invoice-payment-reconciliation-service",
+        "cash-receipts-application"
+      ]
+    }
   },
   "remote-invoice-dispute-resolution": {
     "title": "Remote Invoice Dispute Support Services",
@@ -921,7 +1225,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a contested contract term or credit request, keep the item open. Send the original records and the decision needed to the authorized finance decision-maker, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For distributed billing teams that need consistent dispute preparation, evidence control, and handoffs. Start with a queue that identifies the problem, expected reviewer, and approved route for customer updates or case closure.",
+      "inputs": [
+        "Current invoice version, terms references, and correspondence",
+        "Restricted workspace and escalation or response owners"
+      ],
+      "quality": [
+        "Document the revision and supporting approval for each proposed invoice change.",
+        "Keep customer communication linked to the case and approved response version."
+      ],
+      "scenario": {
+        "title": "A remote reviewer receives the earlier invoice version from a customer thread",
+        "description": "Compare the attachment with the approved billing record and mark which version was issued. Send the version history and open issue to the reviewer. Record any approved replacement or disposition in the central worklist."
+      },
+      "related": [
+        "billing-dispute-support",
+        "outsourced-billing-escalation-management-desk"
+      ]
+    }
   },
   "customer-collections-communication": {
     "title": "Customer Communication Management for AR",
@@ -965,7 +1288,26 @@
         "question": "What should the contact log record?",
         "answer": "The invoice and account ID, date and channel, response status, next action, and any dispute or payment evidence sent for review."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For accounts teams preparing routine customer correspondence under an approved policy. Start with a documented cadence, current balances, and a named owner who can resolve requests for different terms or a disputed amount.",
+      "inputs": [
+        "Approved communication templates and contact preferences",
+        "Current AR evidence and escalation or review rules"
+      ],
+      "quality": [
+        "Verify the account status and approved wording before staging correspondence.",
+        "Record any new commitment or preference with its owner and follow-up date."
+      ],
+      "scenario": {
+        "title": "A client requests a different billing contact while disputing an amount",
+        "description": "Route the contact change and dispute through their respective review channels. Keep the promised next response visible and use the designated account contact only after approval. Save the correspondence in the assigned record for the next reviewer."
+      },
+      "related": [
+        "accounts-receivable-follow-up",
+        "outstanding-accounts-follow-up"
+      ]
+    }
   },
   "outsourced-invoice-lifecycle-management-desk": {
     "title": "Outsourced Invoice Draft Preparation and Human-Review Billing Desk",
@@ -1009,7 +1351,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a revision that replaces a previously approved draft, keep the item open. Send the original records and the decision needed to the designated invoice owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For teams preparing invoices through structured review rather than releasing drafts as soon as they exist. Start with a documented billing trigger and the person authorized to approve the final version and confirm delivery evidence.",
+      "inputs": [
+        "Approved billing triggers, template, and reviewer matrix",
+        "Draft, release, and delivery record instructions"
+      ],
+      "quality": [
+        "Record which versions were prepared, approved, and released at each step.",
+        "Keep unresolved exceptions and failed delivery notices visible with a next owner."
+      ],
+      "scenario": {
+        "title": "A draft passes review but requires a corrected customer reference before release",
+        "description": "Preserve the accepted draft and route the correction for the required recheck. Update the invoice record with the latest version and release approval, then track delivery evidence against that same version."
+      },
+      "related": [
+        "invoice-approval-workflow-management",
+        "specialist-billing-document-archival-service"
+      ]
+    }
   },
   "outsourced-payroll-processing": {
     "title": "Payroll Processing & Recording Service",
@@ -1053,7 +1414,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an unsigned time or deduction adjustment, keep the item open. Send the original records and the decision needed to the authorized payroll owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For payroll teams preparing approved time and adjustments for an authorized reviewer. Start with a pay group whose input sources, exception rules, and reconciliation steps can be verified without changing pay policy or release authority.",
+      "inputs": [
+        "Approved time and adjustment records by payroll period",
+        "Cutoff schedule, payroll reviewer, and comparison rules"
+      ],
+      "quality": [
+        "Match each prepared input to its approved source, date, and pay group.",
+        "Flag anything unapproved or inconsistent before final review."
+      ],
+      "scenario": {
+        "title": "A late time correction arrives after the preview review starts",
+        "description": "Retain the current preview and attach the approved correction to its payroll period. Ask the payroll owner how to handle the cutoff. Record the previous and revised input values and keep the approval tied to the selected version."
+      },
+      "related": [
+        "billing-month-end-close-support-services",
+        "specialist-billing-data-validation-service"
+      ]
+    }
   },
   "dedicated-remote-medical-billing-specialist": {
     "title": "Dedicated Remote Medical Billing Specialist for US Practices",
@@ -1097,7 +1477,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a rejected item that needs coding or payer determination, keep the item open. Send the original records and the decision needed to the authorized billing specialist or clinical coding owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For practices that have an established billing platform, approved worklists, and staff authorized to make coding, clinical, and billing decisions. Start with one administrative claims queue and define the records and status fields available to the specialist.",
+      "inputs": [
+        "Approved claims worklist and payer status sources",
+        "Restricted access and practice-designated review contacts"
+      ],
+      "quality": [
+        "Reconcile the claim reference and approved status source before updating a queue item.",
+        "Route requests for clinical, coding, or coverage decisions to the practice's authorized reviewer."
+      ],
+      "scenario": {
+        "title": "A payer status record does not match an open follow-up task",
+        "description": "Verify that both records point to the same claim and date. Log the discrepancy in the restricted billing queue and send it to the practice reviewer. Keep the workflow state pending until that reviewer confirms the correct disposition."
+      },
+      "related": [
+        "billing-exception-handling-services",
+        "invoice-payment-tracking-services"
+      ]
+    }
   },
   "subscription-billing-support": {
     "title": "Subscription & Recurring Billing Support",
@@ -1141,7 +1540,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an upgrade or cancellation crossing the invoice cutoff, keep the item open. Send the original records and the decision needed to the subscription billing owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For recurring billing teams documenting approved starts, changes, and cancellations with a reliable cutoff process. Start with one plan family with visible effective dates and a reviewer who can confirm any adjustment before invoicing.",
+      "inputs": [
+        "Current plan terms, change history, and billing cutoff dates",
+        "Approved account actions and subscription owner"
+      ],
+      "quality": [
+        "Match a change to its authorization and applied billing period.",
+        "Flag requests affecting credits, rate changes, or timing for the approved billing owner."
+      ],
+      "scenario": {
+        "title": "A customer changes plans after the recurring batch is prepared",
+        "description": "Identify which draft reflects the previous plan and when the change was approved. Ask the billing owner to confirm the effective billing period. Record the approved result beside the earlier billing record without silently replacing its history."
+      },
+      "related": [
+        "billing-schedule-support",
+        "outsourced-invoice-lifecycle-management-desk"
+      ]
+    }
   },
   "freight-billing-outsourcing": {
     "title": "Shipper Billing Operations Inside Your TMS",
@@ -1185,7 +1603,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an accessorial charge without approved supporting evidence, keep the item open. Send the original records and the decision needed to the transportation billing owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For shippers or freight operations teams preparing invoices from approved shipment, rate, and delivery evidence in their TMS. Start with one carrier or shipment type where the billing owner can confirm the accepted source records.",
+      "inputs": [
+        "TMS shipment data and approved rate references",
+        "Delivery records and accessorial review authority"
+      ],
+      "quality": [
+        "Check shipment IDs and stop or delivery references across the evidence set.",
+        "Route disputed fees separately from routine rated lines."
+      ],
+      "scenario": {
+        "title": "A detention fee arrives after the shipment invoice review",
+        "description": "Link the carrier billing line to the shipment and relevant stop evidence. Send the difference to the approved reviewer with the current rate record. Hold the proposed charge until the owner confirms whether the invoice should be revised."
+      },
+      "related": [
+        "billing-exception-handling-services",
+        "invoice-approval-workflow-management"
+      ]
+    }
   },
   "outsourced-billing-escalation-management-desk": {
     "title": "Outsourced Billing Escalation Management Desk for Recurring Invoicing Teams",
@@ -1229,7 +1666,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a repeat dispute or unresolved customer commitment, keep the item open. Send the original records and the decision needed to the billing escalation owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For recurring billing teams that need a reliable next step when an issue exceeds routine handling. Start with approved severity categories and a reviewer who can confirm decisions affecting policy, release, or account adjustments.",
+      "inputs": [
+        "Escalation matrix, response expectations, and evidence requirements",
+        "Approved billing records and on-call decision owners"
+      ],
+      "quality": [
+        "Check that severity, next update time, and decision owner are present before routing.",
+        "Track acknowledgment and any revised review deadline across shifts."
+      ],
+      "scenario": {
+        "title": "A customer dispute is approaching a response deadline with no decision recorded",
+        "description": "Summarize the disputed line, evidence available, owner reached, and promised update. Use the approved escalation route and keep the earlier decision history intact. Record who accepts the next response commitment."
+      },
+      "related": [
+        "billing-dispute-support",
+        "outsourced-billing-customer-query-handling-desk"
+      ]
+    }
   },
   "specialist-billing-data-validation-service": {
     "title": "Specialist Billing Data Validation Service",
@@ -1273,7 +1729,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For two approved systems disagreeing on an account field, keep the item open. Send the original records and the decision needed to the billing data reviewer, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For invoice teams that need missing or contradictory data caught before drafting. Start with an approved set of required fields and clear source rules for determining which discrepancies are reviewable and who can accept corrections.",
+      "inputs": [
+        "Required billing fields and authoritative record sources",
+        "Approved error categories and data owners"
+      ],
+      "quality": [
+        "Verify customer, billing period, amount references, and required approvals before moving an item forward.",
+        "Trace material corrections to dated sources and owner acceptance."
+      ],
+      "scenario": {
+        "title": "A billing batch contains inconsistent customer purchase order formats",
+        "description": "Separate format differences that the approved instructions cover from records that are genuinely unverified. Give the data owner the invoice and source references for their review. Keep the accepted correction tied to the batch."
+      },
+      "related": [
+        "invoice-approval-workflow-management",
+        "billing-backlog-clearance-services"
+      ]
+    }
   },
   "outsourced-billing-customer-query-handling-desk": {
     "title": "Outsourced Billing Customer Query Handling Desk",
@@ -1317,7 +1792,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a request for a refund, concession, or contractual change, keep the item open. Send the original records and the decision needed to the customer billing owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For teams receiving billing questions from more than one channel. Start with routine categories, approved reply wording, and a process for consolidating contacts so the customer has one accountable route to a response.",
+      "inputs": [
+        "Approved inquiry categories and customer verification steps",
+        "Invoice access, reply templates, and specialized review contacts"
+      ],
+      "quality": [
+        "Tie each accepted answer to the current account evidence.",
+        "Keep merged contacts traceable and confirm the assigned reviewer before closing a query."
+      ],
+      "scenario": {
+        "title": "A customer follows up by phone on an unanswered ticket",
+        "description": "Find the verified earlier request and add the new details to its record rather than opening a second case. Confirm the responsible owner and set the next approved reply checkpoint. Preserve the original request date and channel history."
+      },
+      "related": [
+        "billing-inquiry-support",
+        "outsourced-billing-escalation-management-desk"
+      ]
+    }
   },
   "specialist-invoice-payment-reconciliation-service": {
     "title": "Invoice Payment Reconciliation Support for Recurring Billing Teams",
@@ -1361,6 +1855,25 @@
         "question": "When should an open item go back for review?",
         "answer": "For a transfer that cannot be attributed to an invoice, keep the item open. Send the original records and the decision needed to the cash application reviewer, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For recurring billing teams comparing invoice balances with deposit and approved adjustment records. Start with one entity and as-of period and identify who can confirm a match when the invoice and remittance references differ.",
+      "inputs": [
+        "Invoice, deposit, and approved adjustment sources",
+        "Reconciliation cutoff and accountable finance reviewer"
+      ],
+      "quality": [
+        "Match the period, customer, currency, and references before applying the agreed reconciliation status.",
+        "Carry unmatched differences forward with a next reviewer and supporting link."
+      ],
+      "scenario": {
+        "title": "A single bank transfer spans two billing cycles",
+        "description": "Prepare a workpaper showing the deposit reference, dated invoice records, and any allocation details in the remittance. Ask finance to confirm the split and recording period. Keep the unmatched balance visible until the authorized disposition is documented."
+      },
+      "related": [
+        "cash-receipts-application",
+        "customer-account-reconciliation"
+      ]
+    }
   }
 }

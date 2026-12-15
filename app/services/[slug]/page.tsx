@@ -47,7 +47,7 @@ export default async function ServicePage({
 }: {
   params: Promise<{ slug: string }>;
 }) {
-  const { slug } = await params; const brief = serviceBriefs[slug]; if (brief && !brief.existing) return <main tabIndex={-1}><NewPublishedService service={brief} /></main>;
+  const { slug } = await params; const brief = serviceBriefs[slug]; if (brief && !brief.existing) return <main tabIndex={-1} data-service-guide="" className="service-detail-page invoice-published-guide"><NewPublishedService service={brief} /></main>;
   const service = serviceBySlug(slug);
   if (!service) notFound();
   const info = serviceDetails[slug];
