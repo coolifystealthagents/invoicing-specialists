@@ -4462,3 +4462,7 @@ textarea::placeholder {
 .blog-index-hero ~ .content-wrap .article-card h2 {
   font-size: clamp(1.25rem, 1.6vw, 1.625rem);
 }
+
+/* Leave the description available to screen readers. */
+html:root:has(link[rel="canonical"]:is([href$="invoicingspecialists.com/"],[href$="invoicingspecialists.com"])) body main figure.art-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root:has(link[rel="canonical"][href$="invoicingspecialists.com/services"]) body main figure.art-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)){position:absolute!important;inset:auto!important;width:1px!important;height:1px!important;min-height:0!important;min-width:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;margin:-1px!important;padding:0!important;border:0!important;box-shadow:none!important;pointer-events:none!important}
