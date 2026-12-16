@@ -1,0 +1,39 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/vendor-invoice-management.before.md",
+  "before_sha256": "ca9aac6f6dab8d12081219bc37fd7e1cc90840e31b4c7679581e956c04d2099b",
+  "audit_path": "publishing/humanizer/vendor-invoice-management.audit.md",
+  "final_sha256": "15e5bf8e2599b5446a4f2173d679d366247408ddc449d8558cf1fab24910b9b7",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Understanding vendor invoice management",
+    "What happens without a clear process",
+    "Key terms to know",
+    "Setting up a vendor invoice management system",
+    "Start with a simple map",
+    "Set clear rules",
+    "Pick the right tools",
+    "Test before you roll out",
+    "Benefits of automated invoice management",
+    "Overview of OpenText Vendor Invoice Management (VIM)",
+    "Main features",
+    "What VIM works with",
+    "Best practices to boost invoice management capabilities",
+    "Keep the path simple",
+    "Watch the details",
+    "Measure and improve",
+    "Know when to get help",
+    "Frequently asked questions",
+    "What is vendor invoice management?",
+    "How does OpenText VIM improve invoice processing?",
+    "What are key steps to implement an invoice management system?"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
