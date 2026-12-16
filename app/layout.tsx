@@ -26,5 +26,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     data-website-id="dc_ycp5e4o47dlpr2"
     data-domain="invoicingspecialists.com"
     strategy="afterInteractive"
-  /></body></html>;
+  /><PostCoverAssets /></body></html>;
 }
+
+import PostCoverAssets from "./PostCoverAssets";
