@@ -8,24 +8,27 @@ export function MobileToc({ items }: { items: TocItem[] }) {
   const [open, setOpen] = useState(false);
 
   return (
-    <div className={`mobile-toc${open ? ' is-open' : ''}`} aria-label="Article contents">
-      <button
-        type="button"
+    <details
+      className={`mobile-toc${open ? ' is-open' : ''}`}
+      aria-label="Article contents"
+      open={open}
+      onToggle={(event) => setOpen(event.currentTarget.open)}
+    >
+      <summary
         className="mobile-toc-toggle"
         aria-expanded={open}
         aria-controls="mobile-toc-list"
-        onClick={() => setOpen((current) => !current)}
       >
         <span>On this page</span>
         <span aria-hidden="true">{open ? 'Close' : 'Open'}</span>
-      </button>
-      <nav id="mobile-toc-list" aria-label="Table of contents" hidden={!open}>
+      </summary>
+      <nav id="mobile-toc-list" aria-label="Table of contents">
         {items.map((item) => (
           <a key={item.id} href={`#${item.id}`} onClick={() => setOpen(false)}>
             {item.label}
           </a>
         ))}
       </nav>
-    </div>
+    </details>
   );
 }

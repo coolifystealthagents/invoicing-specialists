@@ -1,5 +1,8 @@
 export type Service = { slug: string; name: string; short: string; tasks: string[] };
-export type BlogPost = { slug: string; title: string; description: string; category: string; publishedAt: string; readTime: string; thumbnail?: string; sections: { heading: string; paragraphs: string[] }[]; faq: { q: string; a: string }[]; internalService: string; internalSibling: string; source: { label: string; url: string } };
+export type RichBlock = { type: 'p'; text: string } | { type: 'table'; headers: string[]; rows: string[][] };
+export type RichSubsection = { heading: string; blocks: RichBlock[] };
+export type RichSection = { heading: string; intro: RichBlock[]; subsections: RichSubsection[] };
+export type BlogPost = { slug: string; title: string; description: string; category: string; publishedAt: string; readTime: string; thumbnail?: string; sections: { heading: string; paragraphs: string[] }[]; rich?: RichSection[]; faq: { q: string; a: string }[]; internalService: string; internalSibling: string; source: { label: string; url: string } };
 export type ResearchPost = { slug: string; title: string; summary: string; cluster: string; publishedAt: string; finding: string; thumbnail?: string; methodology?: string; sections?: { heading: string; paragraphs: string[] }[]; faq?: { q: string; a: string }[]; sources: { label: string; url: string }[] };
 export type SiteConfig = {
   name: string; domain: string; siteId: string; niche: string; audience: string; design: string;
