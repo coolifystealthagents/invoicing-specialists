@@ -1,0 +1,42 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/invoice-processing.before.md",
+  "before_sha256": "67e07c4dcf9401513a97e489b002b0cc6826d8eefa8719ecda4c8abc3c77ba06",
+  "audit_path": "publishing/humanizer/invoice-processing.audit.md",
+  "final_sha256": "4fbd2513a7862661386595f00e527e9607f6c78e7a1b953b9ee063ff85c74568",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Introduction to invoice processing",
+    "Key steps in manual and automated invoice processing",
+    "Receive the bill",
+    "Check the bill",
+    "Approve the bill",
+    "Pay and file the bill",
+    "Manual and automated paths",
+    "Benefits of automating invoice workflows",
+    "Less keying and fewer slips",
+    "Faster moves and clear status",
+    "Better records and checks",
+    "Technologies enabling invoice processing automation",
+    "Read the bill with OCR",
+    "Route the bill with rules",
+    "Link to the books and files",
+    "Best practices for optimizing invoice processing",
+    "Map the flow and pick a few measures",
+    "Clean the seller and order data",
+    "Set clear rules and a short review",
+    "Know when to hand off the work",
+    "Frequently asked questions",
+    "What is automated invoice processing?",
+    "How can automation improve invoice workflows?",
+    "What are common challenges in invoice processing?"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
