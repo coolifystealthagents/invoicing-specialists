@@ -194,8 +194,8 @@ export default function ServicesPage() {
         </div>
         <figure className="services-final-visual">
           <Image
-            src="/editorial/services/role-handoff.webp"
-            alt="Coworkers share a business document while planning the next action"
+            src="/section-images/M-RECORDS-004.webp"
+            alt="Assistant reviewing business records"
             fill
             sizes="(max-width: 900px) 90vw, 38vw"
           />

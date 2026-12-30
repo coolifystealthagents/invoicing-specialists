@@ -132,8 +132,8 @@ export function HomePage() {
         <div className="intro-content">
           <figure className="home-support-image">
             <Image
-              src="/editorial/home/billing-capacity.webp"
-              alt="Two finance colleagues review billing documents together in a modern office"
+              src="/section-images/M-RECORDS-003.webp"
+              alt="Assistant reviewing business records"
               fill
               sizes="(max-width: 700px) 90vw, (max-width: 900px) 42vw, 560px"
             />
@@ -204,7 +204,7 @@ export function HomePage() {
             <CTA id="cta-home-method-consultation">Plan the first handoff</CTA>
           </div>
           <figure className="engagement-visual">
-            <Image src="/editorial/home/delegation-workflow.webp" alt="A specialist and client review a workflow together at a desk" fill sizes="(max-width: 900px) 90vw, 43vw" />
+            <Image src="/section-images/M-HANDOFF-003.webp" alt="Colleagues reviewing a project together" fill sizes="(max-width: 900px) 90vw, 43vw" />
             <figcaption>Clear owners, scoped access, and a reviewable first queue.</figcaption>
           </figure>
         </div>
