@@ -13,6 +13,7 @@ import { december17BlogPosts } from './december17-blog';
 import { december19BlogPosts } from './december19-blog';
 import { december21BlogPosts } from './december21-blog';
 import { december29BlogPosts } from './december29-blog';
+import { december30BlogPosts } from './december30-blog';
 import { december18BlogPosts } from './december18-blog';
 import { november22BlogPosts } from './november22-blog';
 import { november19BlogPosts } from './november19-blog';
@@ -63,7 +64,7 @@ const legacyResearchPosts: ResearchPost[] = [
 
 ];
 
-const allBlogPosts: BlogPost[] = [...december29BlogPosts, ...december21BlogPosts, ...december19BlogPosts, ...december18BlogPosts, ...december17BlogPosts, ...december16BlogPosts, ...december15BlogPosts, ...november18BlogPosts, ...november17BlogPosts, ...november16BlogPosts, ...november11BlogPosts, ...november10BlogPosts, ...november09BlogPosts, ...november20BlogPosts, ...november21BlogPosts, ...november23BlogPosts, ...november24BlogPosts, ...november22BlogPosts, ...november19BlogPosts, ...november08BlogPosts, ...november07BlogPosts, ...november06BlogPosts, ...november05BlogPosts, ...november04BlogPosts, ...november03BlogPosts, ...november02BlogPosts, ...november01BlogPosts, ...oct27b, ...oct26b, ...oct25b, ...october22BlogPosts, ...october12BlogPosts, ...legacyBlogPosts].sort((a,b)=>String(b.publishedAt).localeCompare(String(a.publishedAt)));
+const allBlogPosts: BlogPost[] = [...december30BlogPosts, ...december29BlogPosts, ...december21BlogPosts, ...december19BlogPosts, ...december18BlogPosts, ...december17BlogPosts, ...december16BlogPosts, ...december15BlogPosts, ...november18BlogPosts, ...november17BlogPosts, ...november16BlogPosts, ...november11BlogPosts, ...november10BlogPosts, ...november09BlogPosts, ...november20BlogPosts, ...november21BlogPosts, ...november23BlogPosts, ...november24BlogPosts, ...november22BlogPosts, ...november19BlogPosts, ...november08BlogPosts, ...november07BlogPosts, ...november06BlogPosts, ...november05BlogPosts, ...november04BlogPosts, ...november03BlogPosts, ...november02BlogPosts, ...november01BlogPosts, ...oct27b, ...oct26b, ...oct25b, ...october22BlogPosts, ...october12BlogPosts, ...legacyBlogPosts].sort((a,b)=>String(b.publishedAt).localeCompare(String(a.publishedAt)));
 const allResearchPosts: ResearchPost[] = [...november18ResearchPosts, ...november17ResearchPosts, ...november16ResearchPosts, ...november11ResearchPosts, ...november10ResearchPosts, ...november09ResearchPosts, ...november20ResearchPosts, ...november21ResearchPosts, ...november23ResearchPosts, ...november24ResearchPosts, ...november22ResearchPosts, ...november19ResearchPosts, ...november08ResearchPosts, ...november07ResearchPosts, ...november06ResearchPosts, ...november05ResearchPosts, ...november04ResearchPosts, ...november03ResearchPosts, ...november02ResearchPosts, ...november01ResearchPosts, ...oct27r, ...oct26r, ...oct25r, ...october22ResearchPosts, ...october12ResearchPosts, ...legacyResearchPosts].sort((a,b)=>String(b.publishedAt).localeCompare(String(a.publishedAt)));
 
 export const nav = [
